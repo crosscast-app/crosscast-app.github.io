@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crosscast questions and answers</title><meta name="description" content="Common questions about Crosscast.">
+<link rel="stylesheet" href="site.css"><link rel="icon" href="icon.svg" type="image/svg+xml"></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#3d3bf3"/><circle cx="11" cy="21" r="2.4" fill="#fff"/><path d="M9 14.5a8.5 8.5 0 0 1 8.5 8.5M9 8.5A14.5 14.5 0 0 1 23.5 23" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg><span>Crosscast</span></a>
+<nav aria-label="Site"><a href="index.html">Overview</a><a href="features.html">Features</a><a href="tiktok.html">TikTok</a><a href="guide.html">Guide</a><a href="faq.html" aria-current="page">Questions</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav></header>
+<main id="main" class="doc"><h1>Questions and answers</h1><h2>Getting started</h2>
+<h3>What do I need before I can publish anything?</h3>
+<p>One connected account and a video. Connect YouTube first on the <strong>Accounts</strong> page; it also powers most of the growth tools. Each platform needs its own developer app set up on the server, and the Accounts page shows which ones are ready.</p>
+<h3>Why does the Accounts page say &quot;Not set up&quot; for a platform?</h3>
+<p>The server has no developer app details for that platform. Whoever runs the server adds them to the <code>.env</code> file and runs <code>sudo ./deploy/deploy.sh</code>. The Accounts page shows the redirect address to register with the platform.</p>
+<h3>Do I need a brand?</h3>
+<p>No, but it saves work as soon as you run more than one channel. A brand remembers which accounts go together, the tags and footer you always add, and when the channel posts. Bulk schedule, Clips scheduling and &quot;next open slot&quot; all need one.</p>
+<h3>Can more than one person use it?</h3>
+<p>Yes. On the <strong>Team</strong> page an owner or admin invites people by email address and gives each a role: viewer, editor or admin. People can also belong to several workspaces and switch between them.</p>
+<h3>How do I keep clients separate?</h3>
+<p>Give each client its own workspace: <strong>Team</strong>, <strong>New workspace</strong>. Each workspace has its own accounts, brands, posts and people, and nothing is shared between them.</p>
+<h3>How do I switch between light and dark?</h3>
+<p>Use the three small buttons in the bottom-left corner: sun for light, moon for dark, screen to follow your device. The choice is remembered in that browser.</p>
+<h3>What does the version in the corner mean?</h3>
+<p>It is the code of the build that is running. It changes after every update, so if you updated and the code is the same as before, the update did not take.</p>
+<h2>Your account and team</h2>
+<h3>I forgot my password.</h3>
+<p>Use <strong>Forgot your password?</strong> on the sign-in page. If the server has email set up, you get a link that works for an hour. If not, whoever runs the server can make a link with <code>sudo ./deploy/account.sh reset-link you@example.com</code>.</p>
+<h3>I lost my phone and cannot get a sign-in code.</h3>
+<p>Type one of your recovery codes in place of the 6-digit code. Each works once. If you have none left, whoever runs the server can turn two-step sign-in off for you with <code>sudo ./deploy/account.sh disable-2fa you@example.com</code>.</p>
+<h3>The invite link says it has expired.</h3>
+<p>Invites last 14 days and work once. Ask an owner or admin to invite you again; the new link replaces the old one.</p>
+<h3>I was told &quot;Your role in this workspace is viewer&quot;.</h3>
+<p>Viewers can look at everything but cannot change anything. Ask an owner or admin of the workspace to make you an editor on the Team page.</p>
+<h3>Why am I not getting alert emails?</h3>
+<p>Alerts go to owners and admins only, to a confirmed email address, and only when the server has email set up. Check <strong>Your account</strong> for the confirmation status and the alert boxes.</p>
+<h3>Something says I have reached my plan&#39;s limit.</h3>
+<p>The <strong>Plan &amp; billing</strong> page shows what is used and allowed. Remove something you no longer need, wait for the monthly counts to reset on the first of the month, or change plan.</p>
+<h3>What happens when I cancel a paid plan?</h3>
+<p>The plan runs until the end of the period you paid for, then the workspace goes back to Free. Nothing is deleted, but you cannot add more than Free allows.</p>
+<h3>How does a client approve posts without an account?</h3>
+<p>Under <strong>API &amp; settings</strong>, <strong>Approval</strong>, create an approval link for them and send it. They open it, type their name, and approve or send back each waiting post. Sending back needs a note. You see their decision and note on the post.</p>
+<h3>Why can I not approve a post as an editor?</h3>
+<p>Approving is for owners and admins, so that nobody approves their own work. Ask one of them, or send the client an approval link.</p>
+<h3>How do I make every editor&#39;s post wait for approval?</h3>
+<p><strong>API &amp; settings</strong>, <strong>Approval</strong>, choose &quot;Those, and every post made by an editor&quot;.</p>
+<h3>How do I get alerts in Slack, Discord or Telegram?</h3>
+<p><strong>API &amp; settings</strong>, <strong>Webhooks and chat alerts</strong>. Choose the app, paste the channel&#39;s webhook address (or the Telegram bot token and chat id), tick the events, and press <strong>Add</strong>. <strong>Send test</strong> checks it.</p>
+<h3>Can I sign in with Google?</h3>
+<p>Yes, when whoever runs the server has set it up. The button appears on the sign-in page.</p>
+<h3>I think someone else is signed in to my account.</h3>
+<p>Open <strong>Your account</strong>, <strong>Signed-in browsers</strong>, and press <strong>Sign out the others</strong>. Then change your password and turn on two-step sign-in.</p>
+<h3>A workspace says it is suspended. What does that mean?</h3>
+<p>Whoever runs the server has paused it, and the message says why. You can still sign in, look at everything and export your data, but nothing posts and nothing can be changed until it is lifted.</p>
+<h2>Publishing</h2>
+<h3>My YouTube video went up as private. Why?</h3>
+<p>YouTube forces uploads to private for developer projects that have not passed its API audit. The note under the post says so when this happens. You can make the video public by hand in YouTube Studio, and the limit goes away once the Google project passes the audit.</p>
+<h3>TikTok refused my post or posted it privately. Why?</h3>
+<p>Until the TikTok developer app passes TikTok&#39;s audit, it may only post privately, as &quot;Only me&quot;. Set that account&#39;s visibility to <strong>Only me</strong> in the composer, or complete the audit. The Accounts page flags this after a health check.</p>
+<h3>Why did a post fail?</h3>
+<p>Open <strong>Posts</strong>; the reason from the platform is shown under the failed line. The common causes are lost access (reconnect the account), a video the platform will not accept (too long, wrong shape), or a platform limit for the day. Press <strong>Retry</strong> after fixing the cause.</p>
+<h3>Will a failed post be retried automatically?</h3>
+<p>Network problems, rate limits and platform outages are retried up to three times, after 1, 2 and 4 minutes. A refusal from the platform is not retried, because sending the same request again would get the same answer.</p>
+<h3>A post says publishing was interrupted. What should I do?</h3>
+<p>The server restarted during the upload. Check the platform to see whether the post went out. If it did not, press <strong>Retry</strong>. Crosscast does not retry these on its own, to avoid posting twice.</p>
+<h3>Can I edit a post after scheduling it?</h3>
+<p>Yes. On the Posts page press <strong>Edit</strong>. The post opens in the composer and you can change anything, including the time and the accounts. Editing is possible until the first platform starts publishing.</p>
+<h3>Can I save a post and finish it later?</h3>
+<p>Yes. Press <strong>Save as draft</strong> in the composer. Drafts are on the Posts page under the <strong>Drafts</strong> tab.</p>
+<h3>My upload stopped when the connection dropped. Do I start again?</h3>
+<p>No. Uploads are sent in pieces and carry on by themselves when the connection returns. If the tab was closed, pick the same file again and it resumes from where it stopped. A half-finished upload is kept for two days.</p>
+<h3>How do I reuse a video or picture I already uploaded?</h3>
+<p>Open <strong>Library</strong>. Press <strong>New post</strong> on a video, or tick up to ten images and press <strong>New post with N images</strong>.</p>
+<h3>How do I free up space?</h3>
+<p>Open <strong>Library</strong> and delete files you no longer need. A file that a draft or scheduled post still uses cannot be deleted until that post is changed or cancelled. On the server, <code>MEDIA_RETENTION_DAYS</code> deletes files automatically some days after posting.</p>
+<h3>How do I see who changed something?</h3>
+<p>Open <strong>Activity</strong> (owners and admins). It lists who did what and when.</p>
+<h3>Can I change a video that is already published?</h3>
+<p>For YouTube, yes: <strong>Rescue</strong> rewrites the title, description and tags of a live video, and <strong>Title tests</strong> can change the title and thumbnail. Other platforms do not allow changes through their APIs.</p>
+<h3>What happens to my captions and hashtags on each platform?</h3>
+<p>YouTube gets your title, description and tags as written. Other platforms get one caption made from the title and description, with your tags added as hashtags. Write a custom caption under an account in the composer to replace that for one platform.</p>
+<h3>How big can a video be?</h3>
+<p>4 GB by default. The server setting <code>MAX_UPLOAD_MB</code> changes it. Each platform also has its own limits; the composer warns you about length and shape before you post.</p>
+<h3>Can I post photos or text-only posts?</h3>
+<p>Yes. In the composer, step 1 has three buttons: Video, Images and Text only. YouTube and TikTok take videos only, and Instagram and Pinterest need a picture or a video, so those are greyed out when they cannot take the kind you chose.</p>
+<h3>Why did my image post fail on Instagram or Threads with &quot;cannot be reached from the internet&quot;?</h3>
+<p>Those two do not accept an uploaded picture. They collect it from this app&#39;s own address. If the app runs on a private network or a Tailscale address, their servers cannot reach it. Videos to Instagram are not affected. Text posts to Threads are not affected. For images there, the app has to be on a public address.</p>
+<h3>How do I post a landscape video as a vertical one?</h3>
+<p>In step 3, under TikTok, Instagram, YouTube, Threads or Pinterest, change <strong>Shape</strong> to crop or blurred background. The option appears when the uploaded video is wider than it is tall.</p>
+<h3>How do I connect Bluesky?</h3>
+<p>On the Accounts page press <strong>Connect</strong> beside Bluesky and enter your handle and an app password. Make the app password in Bluesky under Settings, Privacy and security, App passwords. Do not use your main password.</p>
+<h3>How do I post as my LinkedIn company page?</h3>
+<p>LinkedIn has to approve your developer app for its Community Management API first. Then, on the Platform setup page, type <code>true</code> in LinkedIn&#39;s company pages box and connect LinkedIn again. Each page you administer appears as its own account.</p>
+<h3>Where does the first comment go?</h3>
+<p>On the YouTube video, from your channel, right after the upload. It cannot be posted on a private video, so on a project that YouTube forces to private it will be skipped, and a note says so.</p>
+<h2>Comments</h2>
+<h3>Which comments show up in the inbox?</h3>
+<p>Comments on posts published through Crosscast in the last 30 days, on YouTube, Facebook, Instagram, Threads and Bluesky. X, TikTok, LinkedIn and Pinterest do not let an app like this read or answer comments.</p>
+<h3>I connected Facebook or Instagram before comments existed. Why is the inbox empty for them?</h3>
+<p>Reading and answering comments needs extra permissions. Connect Facebook &amp; Instagram again on the Accounts page to grant them.</p>
+<h3>Does &quot;Suggest a reply&quot; post anything?</h3>
+<p>No. It writes a draft into the reply box. Nothing is sent until you press <strong>Send reply</strong>.</p>
+<h3>How quickly do new comments appear?</h3>
+<p>Within 30 minutes, or straight away when you press <strong>Check for new comments</strong>.</p>
+<h2>Scheduling</h2>
+<h3>What time zone are scheduled times in?</h3>
+<p>The composer and Calendar use your browser&#39;s time zone. A brand&#39;s posting slots use the time zone set on the brand, and follow its daylight-saving changes.</p>
+<h3>What is a posting slot?</h3>
+<p>A recurring weekday and time when a brand posts, such as Tuesdays at 9:00. &quot;Next open slot&quot; takes the next one that has no post in it yet.</p>
+<h3>How does Crosscast know which times are best?</h3>
+<p>On a brand&#39;s page, <strong>Suggest times from results</strong> compares your past posts by weekday and hour. It needs at least two posts at the same weekday and hour that did at least as well as usual. Tick <strong>Keep these slots tuned automatically</strong> to let it update the slots daily once there are 12 or more posts to learn from.</p>
+<h3>I scheduled a batch and closed the tab. Did it work?</h3>
+<p>Rows that said <strong>Scheduled</strong> before you closed the tab are safe. Rows that were still waiting or uploading were not created. Open Bulk schedule and add those videos again.</p>
+<h3>Does a post waiting for approval lose its slot?</h3>
+<p>No. A held post keeps its slot. If its time passes before you approve it, approving publishes it straight away.</p>
+<h2>Growth tools and numbers</h2>
+<h3>Are the keyword scores real search volumes?</h3>
+<p>No. YouTube does not publish search volumes to anyone. The scores are estimates from public results: how fast the top videos collect views, how big the ranking channels are, and how many already target the phrase. Use them to compare keywords with each other, not as exact counts.</p>
+<h3>What does &quot;1.8×&quot; or &quot;outlier&quot; mean?</h3>
+<p>A video&#39;s views divided by the usual views of that channel for the same format. 1× is a normal video for the channel, 2× did twice as well as usual. It lets you compare a small channel&#39;s hit with a large channel&#39;s average video.</p>
+<h3>Why are the 30-day changes on Competitors blank?</h3>
+<p>They are worked out from daily snapshots, which start the day you begin tracking a channel. They fill in over the following days.</p>
+<h3>Why does Analytics show dashes for some platforms?</h3>
+<p>The platform did not provide that number. LinkedIn gives nothing for personal posts. Instagram and Facebook views need extra permissions on the Meta app. TikTok gives numbers only for public posts.</p>
+<h3>How often are numbers updated?</h3>
+<p>Every 6 hours for posts from the last 90 days. <strong>Refresh numbers</strong> on the Analytics page asks for them immediately.</p>
+<h3>Why does Analytics only show posts made through Crosscast?</h3>
+<p>The top of the page follows up on what Crosscast published. The <strong>YouTube channel analytics</strong> card at the bottom covers the whole channel: watch time, impressions, click-through rate, traffic sources and retention, straight from YouTube.</p>
+<h3>YouTube channel analytics says to connect YouTube again. Why?</h3>
+<p>Those figures need a permission that was not asked for before version 0.7. Press <strong>Connect</strong> beside YouTube on the Accounts page and approve it. Nothing else changes.</p>
+<h3>Why do impressions or click-through rate show &quot;n/a&quot;?</h3>
+<p>YouTube does not report them for every channel through its analytics service. Everything else on the card still works.</p>
+<h3>Why do the YouTube figures stop two days ago?</h3>
+<p>YouTube&#39;s own numbers take about two days to settle. Showing the last two days would show figures that are still changing.</p>
+<h3>How do I send results to a client?</h3>
+<p>Open <strong>Reports</strong>, choose the brand and the period, and press <strong>Create link</strong>. Send them the link. They do not need an account, and they can print it or save it as a PDF. Add your name and logo under <strong>How reports are signed</strong>.</p>
+<h3>Can I stop someone seeing a report I sent?</h3>
+<p>Delete its link on the Reports page. It stops working at once.</p>
+<h3>How do I get my scores on YouTube itself?</h3>
+<p>Install the browser extension: <strong>API &amp; settings</strong>, <strong>Browser extension</strong>. It works in Chrome, Edge and Brave.</p>
+<h3>The extension says it cannot reach Crosscast.</h3>
+<p>The browser has to be able to open your Crosscast address. Check the address in the extension&#39;s settings matches the one you open the app at, and that the computer is on the network (or Tailscale) that can reach it.</p>
+<h3>How do I add captions or a translated title to a YouTube video?</h3>
+<p>In the composer, tick the YouTube account in step 3. <strong>Add a captions file</strong> takes an .srt or .vtt file. <strong>Add a translated title and description</strong> adds one language at a time and needs an AI key on the server.</p>
+<h3>How do I announce a new YouTube video on my other accounts automatically?</h3>
+<p><strong>API &amp; settings</strong>, <strong>Announce new YouTube uploads</strong>. Choose where to announce and what the post should say. It checks the channel every 30 minutes.</p>
+<h3>How do I post my best videos again without doing it by hand?</h3>
+<p>Tick <strong>Evergreen</strong> on each one on the Posts page, then tick <strong>Fill empty slots with evergreen posts</strong> on the brand. A post is repeated at most once every 30 days, and only into a slot that would otherwise be empty.</p>
+<h3>Why is an account missing from the Followers card?</h3>
+<p>TikTok and LinkedIn do not report follower counts to this app, and a YouTube channel that hides its subscriber count reports none. Other accounts appear after the first daily count; press <strong>Count now</strong> to take one straight away.</p>
+<h3>Is a title test a real A/B test?</h3>
+<p>It is a sequential test: version A runs, then version B, each for the same number of days. YouTube&#39;s API cannot show two versions at the same moment. It works well on videos more than a week old. On a brand-new upload the first version benefits from the launch, so wait a week before testing.</p>
+<h3>What happens to my thumbnail if version A wins?</h3>
+<p>If you uploaded the current thumbnail as version A, it is put back. If you did not, Crosscast cannot restore it, because YouTube does not hand back the original. The test page tells you this before you start, and a note is left on the finished test.</p>
+<h3>What does the &quot;Against your own history&quot; panel tell me?</h3>
+<p>How titles like the one you are typing have done on your own channel. It finds past uploads that share words with your title, and compares how your titles perform with and without traits such as a number or a question. It is an estimate, and it needs at least 8 past uploads.</p>
+<h3>Why is the Rescue list empty?</h3>
+<p>Either no YouTube channel is connected, the growth tools have not read the channel yet, or nothing from the last year is far enough under your usual views.</p>
+<h3>How many keywords and competitors can I track?</h3>
+<p>40 keywords and 50 channels. Both use YouTube&#39;s daily API allowance, which is why there is a limit.</p>
+<h3>Why did a growth page say the YouTube quota is used up?</h3>
+<p>The server&#39;s YouTube API key has a daily allowance of 10,000 units, and a new keyword lookup costs about 102. It resets at midnight Pacific time. Lookups you have already made in the last 24 hours are saved and cost nothing.</p>
+<h3>What needs an AI key, and what works without one?</h3>
+<p>Without a key: publishing, scheduling, keyword research, competitors, trends, the audit, analytics, title tests, the SEO score and the history check all work. With a key you also get written titles and descriptions, written video ideas, the coach, rewrites on the Rescue page, and AI-chosen clip moments. Without one, those fall back to simple templates or are switched off.</p>
+<h2>Links and affiliates</h2>
+<h3>How do I track my affiliate programmes?</h3>
+<p>Open <strong>Links &amp; affiliates</strong>. Add each programme you belong to, create a link for each product or offer, and use those links in your posts. Record earnings by typing them in or by importing the report the programme lets you download, and record payouts when you are paid. The page shows clicks, earnings, earnings per click and what each programme still owes you.</p>
+<h3>Why are earnings not filled in automatically?</h3>
+<p>The affiliate networks do not share a common way for an app to read your earnings. Each lets you download a report, and <strong>Import report</strong> reads that file.</p>
+<h3>I imported the same report twice. Is it counted twice?</h3>
+<p>No. Importing replaces what was imported before for the same programme and the same days. Entries you typed in yourself are left alone.</p>
+<h3>My short links do not open for other people.</h3>
+<p>Short links are served by this app, so the app has to be on an address the public internet can reach. If it runs on a private network or a Tailscale address, only people on that network can open them. The page shows a notice when this is the case.</p>
+<h3>Why are there fewer clicks than the platform shows?</h3>
+<p>When a link is posted, the platform and chat apps fetch it to build a preview, and crawlers follow it. Those visits are not people, so they are not counted here.</p>
+<h3>Is the affiliate disclosure added for me?</h3>
+<p>Yes, when a post contains one of your affiliate links and does not already include the line. Owners and admins set the wording at the bottom of <strong>Links &amp; affiliates</strong>. Leaving it empty turns it off, but most platforms and consumer-protection rules expect a disclosure.</p>
+<h3>How does &quot;Refer and earn&quot; work?</h3>
+<p>On services that sell paid plans, <strong>Your account</strong> shows your referral link. When someone signs up through it and pays, you earn a share of their payments for a set number of months. Whoever runs the service pays it out; the page shows what you are owed.</p>
+<h2>Clips</h2>
+<h3>Do my clips get captions automatically?</h3>
+<p>If you add an .srt or .vtt file, yes. Without a file, only when the server has <code>ELEVENLABS_API_KEY</code> set for speech-to-text. With neither, clips are made without captions and the result line says so.</p>
+<h3>How does it decide where to cut?</h3>
+<p>With captions and an AI key, the strongest moments are picked from what is said. Otherwise the clips are spread evenly across the video, and each start is moved to the nearest pause in speech.</p>
+<h3>Does it follow the speaker?</h3>
+<p>No. A landscape video is cropped to the centre. If the subject is off to one side, crop the source first.</p>
+<h3>Why is clip making slow?</h3>
+<p>It runs on the server&#39;s own processor. Expect it to take about as long as the total length of the clips on a small machine.</p>
+<h2>Automation</h2>
+<h3>How do I post from n8n, Make or a script?</h3>
+<p>Create an API key under <strong>API &amp; settings</strong>, then call <code>POST /api/v1/posts</code> with a <code>video_url</code>, or <code>POST /api/v1/upload</code> with a file. The page shows examples you can copy.</p>
+<h3>How do I know when a post has gone out?</h3>
+<p>Add a webhook under <strong>API &amp; settings</strong> and tick &quot;A post is published&quot; and &quot;A post fails&quot;. Or ask <code>GET /api/v1/posts/&lt;id&gt;</code> for the status.</p>
+<h3>How do I check a webhook really came from Crosscast?</h3>
+<p>Each call has an <code>X-Crosscast-Signature</code> header. Compute the HMAC-SHA256 of the raw request body with the webhook&#39;s secret and compare it with the value after <code>sha256=</code>.</p>
+<h3>Can an AI agent post without me seeing it?</h3>
+<p>Only if the approval queue is off. Turn on <strong>Hold automated posts for my approval</strong> and everything an agent or the API schedules waits on the Approvals page. Agents have no way to approve.</p>
+<h3>What can an AI agent do here?</h3>
+<p>Research keywords, read results and the overview, list posts, check a title against your history, get video ideas, and schedule a post from a video link. It cannot approve posts, connect accounts, change settings or delete anything.</p>
+<h3>I lost an API key or webhook secret. Can I see it again?</h3>
+<p>No. Both are shown once. Revoke the key or remove the webhook and create a new one.</p>
+<h2>Running the server</h2>
+<h3>How do I update to a new version?</h3>
+<p>On the server, in the installation folder, run <code>sudo ./deploy/update.sh</code>. It backs up the database, fetches the newest code, rebuilds, and tells you which version is running.</p>
+<h3>How do I set up a platform without editing files on the server?</h3>
+<p>Open <strong>Platform setup</strong> in the menu. It is shown to the owner of the server. Each platform has its steps, the redirect address to copy, and two boxes for the values the platform gives you. Saving takes effect at once.</p>
+<h3>How do I turn on email, paid plans or bucket storage?</h3>
+<p>Those are set in the server&#39;s <code>.env</code> file: <code>SMTP_URL</code> for email, the <code>STRIPE_</code> settings for paid plans, and the <code>S3_</code> settings for a bucket. The Server settings section of the guide lists each one. Run <code>sudo ./deploy/deploy.sh</code> afterwards.</p>
+<h3>I switched on bucket storage. What about files already uploaded?</h3>
+<p>They stay on the server&#39;s disk and keep working. New uploads go to the bucket.</p>
+<h3>How do I back up?</h3>
+<p><code>sudo ./deploy/backup.sh</code> saves the database into the <code>backups</code> folder and keeps 14 days. Add it to cron to run nightly. Also keep a copy of the <code>.env</code> file somewhere safe.</p>
+<h3>What exactly do I need to keep safe?</h3>
+<p>The database backups and the <code>.env</code> file. The <code>APP_SECRET</code> in that file decrypts the stored platform access. Without it, every account has to be reconnected.</p>
+<h3>Are my videos backed up?</h3>
+<p>No. Database backups do not include video files. They live in the server&#39;s media storage. Set <code>MEDIA_RETENTION_DAYS</code> if you want them deleted some days after posting.</p>
+<h3>The &quot;This server&quot; panel says the publishing worker is not running.</h3>
+<p>Posts will not go out until it is. On the server run <code>sudo docker compose ps</code> in the installation folder; the <code>worker</code> line should say running. <code>sudo ./deploy/deploy.sh</code> restarts everything.</p>
+<h3>The corner says &quot;Version unknown&quot;.</h3>
+<p>The build could not read which commit it was made from. The app works normally. It usually means the installation folder is not a git checkout.</p>
+<h3>Is my data sent anywhere?</h3>
+<p>Videos and text go to the platforms you post to. Growth lookups go to YouTube&#39;s API. If an AI key is set, the text you ask it to work on goes to that AI provider. Nothing else leaves your server.</p>
+<h3>How do I get all my data out?</h3>
+<p><strong>API &amp; settings</strong>, <strong>This server</strong>, <strong>Export my data</strong>. It downloads one file with everything in the workspace except passwords, access tokens and the video files.</p>
+</main>
+<footer><p><b>Crosscast</b>. Contact: <a href="mailto:zellavey@wilanproperties.com">zellavey@wilanproperties.com</a></p>
+<p><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="guide.html">Guide</a><a href="faq.html">Questions</a></p></footer>
+</body></html>

@@ -1,0 +1,2942 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Crosscast guide</title><meta name="description" content="What every page and option in Crosscast does.">
+<link rel="stylesheet" href="site.css"><link rel="icon" href="icon.svg" type="image/svg+xml"></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="top"><a class="brand" href="index.html"><svg viewBox="0 0 32 32" width="30" height="30" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#3d3bf3"/><circle cx="11" cy="21" r="2.4" fill="#fff"/><path d="M9 14.5a8.5 8.5 0 0 1 8.5 8.5M9 8.5A14.5 14.5 0 0 1 23.5 23" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/></svg><span>Crosscast</span></a>
+<nav aria-label="Site"><a href="index.html">Overview</a><a href="features.html">Features</a><a href="tiktok.html">TikTok</a><a href="guide.html" aria-current="page">Guide</a><a href="faq.html">Questions</a><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a></nav></header>
+<main id="main" class="doc"><p class="lede">What every page and option does. The same guide is built into the app.</p><h2>Getting started</h2>
+<p>Crosscast does two jobs in one place. It publishes one post (a video, images, or text) to several platforms, and it helps you decide what to make and how to title it.</p>
+<p>The fastest path from a new installation to a first post:</p>
+<ol>
+<li><strong>Create the owner account.</strong> The first person to open the site registers and owns the workspace. After that, sign-up is closed unless the server setting <code>ALLOW_SIGNUP</code> is turned on.</li>
+<li><strong>Connect an account.</strong> Open <strong>Accounts</strong> and connect YouTube first. Each platform needs its own developer app on the server; the Accounts page shows which are ready.</li>
+<li><strong>Create a brand.</strong> Open <strong>Brands</strong> and make one for each channel you run. Give it its accounts, default tags and the times it posts.</li>
+<li><strong>Publish.</strong> Press <strong>New post</strong>, drop in a video, choose the brand, and publish or schedule.</li>
+</ol>
+<p>Everything else builds on those four things.</p>
+<h3>How the menu is organised</h3>
+<table>
+<thead>
+<tr>
+<th>Group</th>
+<th>Pages</th>
+<th>What they are for</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Publish</td>
+<td>Overview, Approvals, Calendar, Posts, Comments, Bulk schedule, Clips, Library, Brands, Accounts</td>
+<td>Getting videos out and seeing what is queued</td>
+</tr>
+<tr>
+<td>Grow</td>
+<td>Analytics, Reports, Links &amp; affiliates, Keywords, Title tests, Rescue, Competitors, Trends, Channel audit, Video ideas, Script writer, Coach</td>
+<td>Deciding what to make and improving what is published</td>
+</tr>
+<tr>
+<td>Workspace</td>
+<td>Team, Activity, Plan &amp; billing, API &amp; settings, Platform setup, Admin, Your account</td>
+<td>People, plans, automation, and the server itself</td>
+</tr>
+</tbody></table>
+<h3>The bottom-left corner</h3>
+<table>
+<thead>
+<tr>
+<th>Item</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Your name</td>
+<td>The account that is signed in. Click it to open <strong>Your account</strong></td>
+</tr>
+<tr>
+<td>Sign out</td>
+<td>Ends the session on this browser. Sessions otherwise last 30 days</td>
+</tr>
+<tr>
+<td>Version</td>
+<td>The build that is running. It changes after every update, so you can tell an update took effect. Hover for the release number and build time</td>
+</tr>
+<tr>
+<td>Sun, moon, screen</td>
+<td>Light theme, dark theme, or match this device. The choice is remembered in this browser only</td>
+</tr>
+<tr>
+<td>Documentation &amp; FAQ</td>
+<td>Opens this guide</td>
+</tr>
+<tr>
+<td>Privacy, Terms</td>
+<td>The privacy policy and terms of service for this server</td>
+</tr>
+</tbody></table>
+<p>When you belong to more than one workspace, a selector appears under the product name at the top of the menu. Choosing a workspace switches everything you see to it.</p>
+<h2>Overview</h2>
+<p>The landing page. It shows every brand side by side so you can see all your channels without opening each one.</p>
+<p><strong>Getting started</strong> appears at the top of a new workspace: connect an account, create a brand, publish a first post, turn on two-step sign-in. Each unfinished step is a link. It goes away when every step is done, or when you press <strong>Hide this</strong>.</p>
+<p><strong>Needs attention</strong> appears at the top when something is wrong. Each line says which brand and what the problem is.</p>
+<table>
+<thead>
+<tr>
+<th>Flag</th>
+<th>What triggers it</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Needs reconnecting</td>
+<td>A platform refused the stored access. Reconnect on the Accounts page</td>
+</tr>
+<tr>
+<td>An account&#39;s health message</td>
+<td>The daily connection check found a problem or a restriction</td>
+</tr>
+<tr>
+<td>Failed posts</td>
+<td>One or more posts failed in the last 7 days</td>
+</tr>
+<tr>
+<td>Quiet</td>
+<td>Nothing published for more than 14 days and nothing scheduled</td>
+</tr>
+<tr>
+<td>Has posting slots but nothing is scheduled</td>
+<td>The brand has a posting rhythm set up and an empty queue</td>
+</tr>
+<tr>
+<td>Views gained are down</td>
+<td>Views gained this week are less than 60% of the week before (only when the week before had at least 200)</td>
+</tr>
+</tbody></table>
+<p>Each brand card shows:</p>
+<table>
+<thead>
+<tr>
+<th>Figure</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Views gained, 7 days</td>
+<td>New views on posts published through Crosscast in the last 7 days, with the change against the 7 days before</td>
+</tr>
+<tr>
+<td>Posts, 30 days</td>
+<td>How many platform posts went out in the last 30 days</td>
+</tr>
+<tr>
+<td>YouTube subscribers</td>
+<td>Shown when the brand has a YouTube channel that the growth tools have read. The small figure is the change over 30 days, once daily snapshots exist</td>
+</tr>
+<tr>
+<td>Last published, scheduled</td>
+<td>When the brand last posted, how many posts are queued and when the next goes out</td>
+</tr>
+</tbody></table>
+<p>Accounts that belong to no brand are grouped as <strong>No brand</strong>.</p>
+<p>The button at the top right appears when posts are waiting for approval.</p>
+<h2>New post</h2>
+<p>The composer. Four numbered steps on the left, live checks on the right.</p>
+<p><strong>Brand selector (top right).</strong> Choosing a brand ticks that brand&#39;s accounts, adds its default tags, appends its description footer, and applies its default options. Anything you already typed is kept. It appears once you have at least one brand.</p>
+<h3>Step 1: What to post</h3>
+<p>The three buttons at the top right of this step choose the kind of post.</p>
+<table>
+<thead>
+<tr>
+<th>Kind</th>
+<th>What it is</th>
+<th>Where it can go</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Video</td>
+<td>One video file</td>
+<td>Every platform</td>
+</tr>
+<tr>
+<td>Images</td>
+<td>One to ten pictures (JPEG, PNG, WebP or GIF, up to 20 MB each)</td>
+<td>Instagram, Facebook, X, LinkedIn, Threads, Bluesky, Pinterest</td>
+</tr>
+<tr>
+<td>Text only</td>
+<td>Words, no file</td>
+<td>Facebook, X, LinkedIn, Threads, Bluesky</td>
+</tr>
+</tbody></table>
+<p>Accounts that cannot take the chosen kind are greyed out in step 3, with the reason. The panel on the right lists where the chosen kind can go.</p>
+<p><strong>Images.</strong> Drop or choose pictures. Each shows its size in pixels. The arrow moves a picture earlier; <strong>Remove</strong> takes it out. With several pictures, Facebook, LinkedIn, Instagram and Threads post them together; X and Bluesky use the first four; Pinterest uses the first one.</p>
+<p><strong>Text only.</strong> Nothing to upload. Write the post in step 2.</p>
+<p>For a video:</p>
+<table>
+<thead>
+<tr>
+<th>Control</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Drop area</td>
+<td>Drop a file or click to choose one. MP4 or MOV works on every platform. Click again to replace it. The file is sent in pieces, so if the connection drops the upload carries on from where it stopped. If the tab closes, pick the same file again and it resumes</td>
+</tr>
+<tr>
+<td>Paste a link, Fetch</td>
+<td>The server downloads the video from a direct link. It must point at the file itself, not a web page</td>
+</tr>
+<tr>
+<td>Length and shape line</td>
+<td>Read from the file on upload: size, duration, frame size</td>
+</tr>
+<tr>
+<td>Warnings list</td>
+<td>Shown when a chosen platform will refuse or reshape this video (see the table below)</td>
+</tr>
+<tr>
+<td>Add YouTube thumbnail</td>
+<td>Appears when a YouTube account is ticked. JPEG or PNG, up to 2 MB, 1280×720 recommended</td>
+</tr>
+<tr>
+<td>Make one from the video</td>
+<td>Opens the thumbnail maker (below)</td>
+</tr>
+</tbody></table>
+<p><strong>Thumbnail maker.</strong> Builds a 1280×720 thumbnail from the video itself.</p>
+<table>
+<thead>
+<tr>
+<th>Control</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Frame</td>
+<td>Slide to the moment in the video to use as the picture</td>
+</tr>
+<tr>
+<td>Headline</td>
+<td>The words drawn on it. Three or four read best at small sizes</td>
+</tr>
+<tr>
+<td>Text at the bottom, middle, top</td>
+<td>Where the headline sits</td>
+</tr>
+<tr>
+<td>White on dark, Yellow on dark, Dark on light</td>
+<td>The headline&#39;s colours</td>
+</tr>
+<tr>
+<td>Text size</td>
+<td>How large the headline is</td>
+</tr>
+<tr>
+<td>Darken (or Lighten) the picture</td>
+<td>How much the picture is toned down behind the words</td>
+</tr>
+<tr>
+<td>Use as the thumbnail</td>
+<td>Saves it and attaches it to this post</td>
+</tr>
+</tbody></table>
+<p>Warnings you may see:</p>
+<table>
+<thead>
+<tr>
+<th>Warning</th>
+<th>Rule behind it</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>YouTube will treat this as a Short</td>
+<td>Vertical or square, and 3 minutes or less</td>
+</tr>
+<tr>
+<td>X: longer than 2:20</td>
+<td>Accounts without Premium are refused above 140 seconds</td>
+</tr>
+<tr>
+<td>Instagram: over 15 minutes</td>
+<td>Reels above 15 minutes are refused</td>
+</tr>
+<tr>
+<td>Instagram or TikTok: not vertical</td>
+<td>It will show with bars or be cropped</td>
+</tr>
+<tr>
+<td>TikTok: longer than 10 minutes</td>
+<td>The limit for most accounts posting through the API</td>
+</tr>
+<tr>
+<td>LinkedIn: longer than 15 minutes</td>
+<td>It may be refused</td>
+</tr>
+<tr>
+<td>Threads: over 5 minutes</td>
+<td>Refused</td>
+</tr>
+<tr>
+<td>Bluesky: over 3 minutes</td>
+<td>Usually refused</td>
+</tr>
+<tr>
+<td>Pinterest: under 4 seconds or over 15 minutes</td>
+<td>Refused</td>
+</tr>
+<tr>
+<td>Threads, or Instagram and Threads for images: cannot be reached</td>
+<td>These two collect the file from this app&#39;s address. On a server that is not on the public internet they fail</td>
+</tr>
+</tbody></table>
+<h3>Step 2: Title, description and tags</h3>
+<p>For an image post this step is called <strong>Caption and tags</strong>, and for a text post <strong>The post</strong>, with a single <strong>Text</strong> box.</p>
+<table>
+<thead>
+<tr>
+<th>Control</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>What is the video about</td>
+<td>A plain description of the video, used for generating text</td>
+</tr>
+<tr>
+<td>Target keyword</td>
+<td>The search phrase you want to rank for. It drives the keyword checks in the SEO score</td>
+</tr>
+<tr>
+<td>Long-form or Short</td>
+<td>Tells the generator which style to write</td>
+</tr>
+<tr>
+<td>Generate</td>
+<td>Writes five title options, a description, tags and a caption for each platform. It fills only the fields you have left empty. With no AI key on the server it falls back to simple templates</td>
+</tr>
+<tr>
+<td>Title options</td>
+<td>Click one to use it</td>
+</tr>
+<tr>
+<td>Title</td>
+<td>Up to 100 characters (YouTube&#39;s limit)</td>
+</tr>
+<tr>
+<td>Description</td>
+<td>Up to 5,000 characters</td>
+</tr>
+<tr>
+<td>Tags</td>
+<td>Comma separated. YouTube allows 500 characters in total</td>
+</tr>
+<tr>
+<td>Insert a tracked link</td>
+<td>Adds one of your short links (from Links &amp; affiliates) to the description. When the post goes out, each platform gets its own copy of the link, so clicks are counted per post and per platform. If it is an affiliate link, your disclosure line is added to that post</td>
+</tr>
+<tr>
+<td>Insert saved text</td>
+<td>Adds a saved caption or sign-off to the end of the description. Appears once something is saved</td>
+</tr>
+<tr>
+<td>Save this text for reuse</td>
+<td>Saves the current description under a name</td>
+</tr>
+</tbody></table>
+<p>YouTube receives the title, description and tags exactly as written. Every other platform gets one caption built from them, with tags turned into hashtags, unless you write a custom caption in step 3.</p>
+<h3>Step 3: Where to post</h3>
+<p>Tick the accounts to post to. Options appear under each ticked account.</p>
+<table>
+<thead>
+<tr>
+<th>Platform</th>
+<th>Options</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>YouTube</td>
+<td>Visibility (Public, Unlisted, Private), Category, Playlist, First comment, Made for kids, Notify subscribers</td>
+</tr>
+<tr>
+<td>TikTok</td>
+<td>Who can see the video, whether people may comment, Duet or Stitch, a disclosure for promotional videos, custom caption up to 2,200 characters</td>
+</tr>
+<tr>
+<td>Instagram</td>
+<td>Custom caption up to 2,200 characters. Posted as a Reel</td>
+</tr>
+<tr>
+<td>Facebook</td>
+<td>Custom description up to 5,000 characters. Posted to the Page as a video</td>
+</tr>
+<tr>
+<td>X</td>
+<td>Custom post text up to 280 characters</td>
+</tr>
+<tr>
+<td>LinkedIn</td>
+<td>Custom post text up to 3,000 characters. Posted to your profile, or to a company page when that page&#39;s account is ticked</td>
+</tr>
+<tr>
+<td>Threads</td>
+<td>Custom post text up to 500 characters</td>
+</tr>
+<tr>
+<td>Bluesky</td>
+<td>Custom post text up to 300 characters. Links and hashtags become clickable</td>
+</tr>
+<tr>
+<td>Pinterest</td>
+<td>Board (the first board unless you pick one), the link the Pin opens, custom description up to 800 characters</td>
+</tr>
+</tbody></table>
+<p><strong>TikTok options.</strong> TikTok sets rules for apps that post for you, so its options work a little differently:</p>
+<table>
+<thead>
+<tr>
+<th>Control</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Posting to TikTok as</td>
+<td>The TikTok name the video will appear under</td>
+</tr>
+<tr>
+<td>Who can see this video</td>
+<td>You must choose each time; nothing is chosen for you. Only the choices your TikTok account allows are listed</td>
+</tr>
+<tr>
+<td>Allow people to Comment, Duet, Stitch</td>
+<td>All off until you tick them. One that is turned off in your TikTok settings cannot be ticked here</td>
+</tr>
+<tr>
+<td>This video promotes a brand, product or service</td>
+<td>Tick for promotional videos, then say whether it is your own brand, a paid partnership, or both. TikTok adds a &quot;Promotional content&quot; or &quot;Paid partnership&quot; label. A paid partnership video cannot be set to Only me</td>
+</tr>
+</tbody></table>
+<p>The line under these options links to the TikTok terms you agree to by posting.</p>
+<p><strong>Shape.</strong> Appears under TikTok, Instagram, YouTube, Threads and Pinterest when the uploaded video is landscape.</p>
+<table>
+<thead>
+<tr>
+<th>Choice</th>
+<th>What the platform receives</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>As uploaded</td>
+<td>The landscape video</td>
+</tr>
+<tr>
+<td>Crop to vertical</td>
+<td>A vertical copy that keeps the middle of the picture and cuts the sides</td>
+</tr>
+<tr>
+<td>Fit vertical on a blurred background</td>
+<td>A vertical copy with the whole picture in the middle and a blurred, enlarged copy behind it</td>
+</tr>
+</tbody></table>
+<p>The vertical copy is 1080×1920. It is made on the server just before posting, once per video and shape, and reused by every platform that asks for it. Making it takes about as long as the video on a small server. Use it on YouTube to post a landscape video of three minutes or less as a Short.</p>
+<p>A coloured note under an account means its last health check found something. Fix it before posting to that account.</p>
+<p><strong>Captions file</strong> (YouTube). Add an .srt or .vtt file and it is uploaded with the video as its captions. The small box beside it is the captions&#39; language, as a code such as <code>en</code> or <code>es</code>. With an AI key on the server, <strong>Write chapters from it</strong> reads the captions and adds a list of chapters to the description, starting at 0:00.</p>
+<p><strong>Translated title and description</strong> (YouTube, needs an AI key). Choose a language and the title and description are translated and attached, so viewers who use YouTube in that language see them. Each added language shows as a tag; the × removes it. Translate after the title and description are final, because later edits are not re-translated.</p>
+<p><strong>First comment</strong> is posted from your channel right after the upload. It cannot be posted on a private video.</p>
+<p><strong>Playlist</strong> lists the playlists on that channel. They load the first time you tick the account.</p>
+<h3>Step 4: When</h3>
+<table>
+<thead>
+<tr>
+<th>Choice</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Post now</td>
+<td>Publishing starts within a few seconds</td>
+</tr>
+<tr>
+<td>Schedule</td>
+<td>Pick a date and time in your own time zone</td>
+</tr>
+<tr>
+<td>Use the brand&#39;s next open slot</td>
+<td>Fills in the brand&#39;s next free posting slot. Appears when a brand is selected</td>
+</tr>
+</tbody></table>
+<table>
+<thead>
+<tr>
+<th>Button</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Publish, or Schedule post</td>
+<td>Sends the post now or at the chosen time</td>
+</tr>
+<tr>
+<td>Save as draft</td>
+<td>Keeps the post without sending it. A draft can be unfinished: no accounts ticked, no date. Find it on the Posts page under <strong>Drafts</strong></td>
+</tr>
+<tr>
+<td>Save changes</td>
+<td>Shown when you opened a scheduled post to change it</td>
+</tr>
+<tr>
+<td>Send for approval first</td>
+<td>Holds the post on the Approvals page until an owner, an admin, or a client with an approval link says yes. Ticked and locked for editors when the workspace requires it</td>
+</tr>
+</tbody></table>
+<p>The main button stays disabled until there is something to post (a video, an image, or text), at least one account is ticked, and (for YouTube) there is a title. The reason is shown beside it.</p>
+<h3>Preview (right side)</h3>
+<p>Appears once an account is ticked. For each ticked account it shows the words that account will post, after its length limit and hashtag rules are applied, with the character count against the limit. &quot;Cut to fit&quot; means the text was longer than the platform allows and was shortened. Write a custom caption under that account in step 3 to control exactly what it says.</p>
+<h3>SEO score (right side)</h3>
+<p>Shown for video posts. A score out of 100 that updates as you type. Each check shows the points earned and, when points are missing, what to change.</p>
+<table>
+<thead>
+<tr>
+<th>Check</th>
+<th>Full marks when</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Title length</td>
+<td>30 to 70 characters</td>
+</tr>
+<tr>
+<td>Title is not all caps</td>
+<td>The title is not written entirely in capitals</td>
+</tr>
+<tr>
+<td>Keyword in title</td>
+<td>Every word of the target keyword appears in the title</td>
+</tr>
+<tr>
+<td>Keyword near the start of the title</td>
+<td>The keyword begins within the first 25 characters</td>
+</tr>
+<tr>
+<td>Keyword in the first lines of the description</td>
+<td>The keyword appears in the first 200 characters</td>
+</tr>
+<tr>
+<td>Keyword in tags</td>
+<td>One tag contains the keyword</td>
+</tr>
+<tr>
+<td>Description depth</td>
+<td>500 characters or more</td>
+</tr>
+<tr>
+<td>Hashtags</td>
+<td>1 to 5 hashtags in the description. More than 15 and YouTube ignores all of them</td>
+</tr>
+<tr>
+<td>Call to action or link</td>
+<td>The description contains a link or a prompt such as subscribe or watch next</td>
+</tr>
+<tr>
+<td>Chapters</td>
+<td>Shown only when the description has timestamps; they must start at 0:00</td>
+</tr>
+<tr>
+<td>Tag coverage</td>
+<td>5 to 20 tags</td>
+</tr>
+<tr>
+<td>Tags within YouTube&#39;s limit</td>
+<td>500 characters or fewer in total</td>
+</tr>
+<tr>
+<td>Mix of specific and broad tags</td>
+<td>At least one tag of three or more words and one of two or fewer</td>
+</tr>
+</tbody></table>
+<p>The four keyword checks appear only when a target keyword is entered.</p>
+<h3>Against your own history (right side)</h3>
+<p>Appears a moment after you type a title of eight or more characters, when a YouTube channel is connected and has at least 8 past uploads.</p>
+<table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>The large figure</td>
+<td>An estimate of how this title would do, as a multiple of your usual views. 1× is a normal video for your channel</td>
+</tr>
+<tr>
+<td>Similar past titles</td>
+<td>Your uploads that share words with this title, each with how it performed</td>
+</tr>
+<tr>
+<td>Patterns on your channel</td>
+<td>How your titles do with and without a trait, such as containing a number or being a question. Only shown when you have at least 4 uploads on each side and the difference is meaningful</td>
+</tr>
+</tbody></table>
+<p>It is an estimate from your own uploads, not a forecast.</p>
+<h2>Approvals</h2>
+<p>Posts that arrived without you and are waiting for a yes. A number beside the menu item shows how many.</p>
+<p>A post lands here when the workspace&#39;s approval setting says it should wait (see <strong>API &amp; settings</strong>, <strong>Approval</strong>), or when its author ticked <strong>Send for approval first</strong>. A single API call can also ask to be held.</p>
+<p>Owners and admins approve and reject. Editors see the queue but cannot decide, so nobody approves their own post. A client can decide through an approval link without an account.</p>
+<p>Each card shows the video, where it will go, the brand and the scheduled time. You can edit the title and description before deciding.</p>
+<table>
+<thead>
+<tr>
+<th>Button</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Approve and schedule</td>
+<td>The post is released and goes out at its scheduled time</td>
+</tr>
+<tr>
+<td>Approve and publish</td>
+<td>Shown when there is no future time; publishing starts straight away</td>
+</tr>
+<tr>
+<td>Reject</td>
+<td>The post is cancelled. Nothing is published</td>
+</tr>
+</tbody></table>
+<p>A held post keeps its posting slot, so the slot is not handed to another post while it waits. If the scheduled time passes before you approve, approving publishes it immediately.</p>
+<p>Once decided, the post shows who approved or rejected it on the Posts page.</p>
+<h2>Calendar</h2>
+<p>A month view of everything scheduled and published, in your local time.</p>
+<table>
+<thead>
+<tr>
+<th>Element</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Arrows</td>
+<td>Previous and next month</td>
+</tr>
+<tr>
+<td>Coloured edge</td>
+<td>The brand&#39;s colour</td>
+</tr>
+<tr>
+<td>Faded entry</td>
+<td>Published</td>
+</tr>
+<tr>
+<td>Struck-through entry</td>
+<td>At least one platform failed</td>
+</tr>
+<tr>
+<td>+ post</td>
+<td>Appears when you point at today or a future day. Opens the composer with that date at 9:00</td>
+</tr>
+<tr>
+<td>+N more</td>
+<td>The day has more than four entries. Click to open Posts</td>
+</tr>
+</tbody></table>
+<p>Click any entry to open the Posts page. Hover an entry for its time, status, platforms and brand. Cancelled posts are not shown.</p>
+<h2>Posts</h2>
+<p>Every post, newest first, with the result on each platform. The page refreshes itself while anything is publishing.</p>
+<p><strong>Posts</strong> and <strong>Drafts</strong> are separate tabs. Drafts are posts you saved without sending.</p>
+<table>
+<thead>
+<tr>
+<th>Status</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Queued</td>
+<td>Waiting to start, usually for a few seconds</td>
+</tr>
+<tr>
+<td>Scheduled</td>
+<td>Waiting for its scheduled time</td>
+</tr>
+<tr>
+<td>Awaiting approval</td>
+<td>Held in the approval queue</td>
+</tr>
+<tr>
+<td>Publishing</td>
+<td>The upload is in progress</td>
+</tr>
+<tr>
+<td>Published</td>
+<td>Live. <strong>View post</strong> opens it on the platform</td>
+</tr>
+<tr>
+<td>Failed</td>
+<td>The platform refused it or the upload broke. The reason is shown underneath</td>
+</tr>
+<tr>
+<td>Cancelled</td>
+<td>You cancelled or rejected it before it went out</td>
+</tr>
+</tbody></table>
+<table>
+<thead>
+<tr>
+<th>Button</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Edit</td>
+<td>Opens the post in the composer to change anything about it: words, files, accounts, options, time. Available until the first platform starts publishing it</td>
+</tr>
+<tr>
+<td>Open draft</td>
+<td>Opens a draft in the composer to finish it</td>
+</tr>
+<tr>
+<td>Cancel</td>
+<td>Stops every platform that has not started yet</td>
+</tr>
+<tr>
+<td>Retry</td>
+<td>Tries a failed or cancelled platform again</td>
+</tr>
+<tr>
+<td>Remove</td>
+<td>Takes the post off this list. Anything already published stays on the platforms</td>
+</tr>
+</tbody></table>
+<p>Views and likes appear beside a published platform once numbers have been collected.</p>
+<p>A grey note under a published platform is information from the platform, for example that YouTube forced the video to private, or that a thumbnail could not be set.</p>
+<p><strong>Evergreen.</strong> On a published post, tick <strong>Evergreen</strong> to have it posted again automatically. It is used when its brand has <strong>Fill empty slots with evergreen posts</strong> ticked and a posting slot within the next day and a half has nothing in it. The evergreen post that has gone longest without a repeat is chosen, never sooner than 30 days after it last went out, and it goes to the same accounts as before. Repeats are marked as such and follow the workspace&#39;s approval setting.</p>
+<p><strong>Notes.</strong> Under each post, <strong>Notes</strong> opens the notes your team (and clients, through an approval link) have left on it, with a box to add one. Notes are never published.</p>
+<p><strong>Automatic retries.</strong> Network problems, rate limits and platform server errors are retried up to three times, after 1, 2 and 4 minutes. A refusal from the platform is not retried because the request itself needs changing.</p>
+<p><strong>Interrupted uploads.</strong> If the server restarts in the middle of an upload, that platform is marked failed with a note asking you to check the platform before retrying. Crosscast never re-posts on its own after an interruption, because the post may already have gone out.</p>
+<h2>Comments</h2>
+<p>One inbox for comments on your published posts. A number beside the menu item shows how many are waiting.</p>
+<p>Comments are collected every 30 minutes from posts published through Crosscast in the last 30 days, on YouTube, Facebook, Instagram, Threads and Bluesky. The other platforms do not let an app read or answer comments.</p>
+<table>
+<thead>
+<tr>
+<th>Control</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Check for new comments</td>
+<td>Collects now instead of waiting</td>
+</tr>
+<tr>
+<td>Waiting, Done</td>
+<td>Comments that still need you, and ones that are dealt with</td>
+</tr>
+<tr>
+<td>Platform</td>
+<td>Show one platform only</td>
+</tr>
+<tr>
+<td>Reply box, Send reply</td>
+<td>Posts your reply on the platform, from the account that made the post, and moves the comment to Done</td>
+</tr>
+<tr>
+<td>Suggest a reply</td>
+<td>Writes a draft in the box for you to edit. Nothing is sent until you press Send reply. Needs an AI key on the server</td>
+</tr>
+<tr>
+<td>Saved replies</td>
+<td>Fills the box with a reply you saved earlier</td>
+</tr>
+<tr>
+<td>Save this reply</td>
+<td>Saves what is in the box under a name, to use again</td>
+</tr>
+<tr>
+<td>Mark done without replying</td>
+<td>Moves it to Done</td>
+</tr>
+<tr>
+<td>Move back to waiting</td>
+<td>On the Done tab, puts a comment back</td>
+</tr>
+</tbody></table>
+<p>Each comment shows who wrote it, when, which post it is on (with a link), and the comment it answers when it is a reply.</p>
+<p>A comment you have already answered in the platform&#39;s own app is moved to Done on the next check. Your own comments are never shown as waiting.</p>
+<h2>Bulk schedule</h2>
+<p>Upload a batch of videos and spread them across a brand&#39;s posting times.</p>
+<table>
+<thead>
+<tr>
+<th>Control</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Brand</td>
+<td>Required. Posts go to that brand&#39;s connected accounts with its default tags, description footer and options</td>
+</tr>
+<tr>
+<td>Fill the brand&#39;s next open slots</td>
+<td>Each video takes the next free slot, in order</td>
+</tr>
+<tr>
+<td>Evenly spaced from a start time</td>
+<td>Choose the first post time and a gap of 4 hours up to 7 days</td>
+</tr>
+<tr>
+<td>Post all now</td>
+<td>Everything is published as soon as it uploads</td>
+</tr>
+<tr>
+<td>Add videos</td>
+<td>Choose several files at once</td>
+</tr>
+<tr>
+<td>Title</td>
+<td>Starts from the file name. Edit it before scheduling</td>
+</tr>
+</tbody></table>
+<p>Keep the tab open until every row says <strong>Scheduled</strong>. A row that fails shows why and can be tried again by pressing the button once more.</p>
+<p>To change a single post afterwards, cancel it on the Posts page and make it again in the composer.</p>
+<h2>Clips</h2>
+<p>Turns one long video into vertical clips with captions.</p>
+<table>
+<thead>
+<tr>
+<th>Control</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Source video</td>
+<td>A video already uploaded, or upload a new one</td>
+</tr>
+<tr>
+<td>Number of clips</td>
+<td>1 to 12</td>
+</tr>
+<tr>
+<td>Clip length</td>
+<td>About 20 to 90 seconds each</td>
+</tr>
+<tr>
+<td>Brand</td>
+<td>Optional. Needed for scheduling</td>
+</tr>
+<tr>
+<td>Burn in captions</td>
+<td>Draws captions onto the picture</td>
+</tr>
+<tr>
+<td>Add a captions file</td>
+<td>An .srt or .vtt file for the source video</td>
+</tr>
+<tr>
+<td>Schedule into the brand&#39;s next open slots</td>
+<td>Posts each clip to the brand&#39;s YouTube, TikTok and Instagram accounts</td>
+</tr>
+</tbody></table>
+<p><strong>How the cuts are chosen.</strong> With a captions file and an AI key on the server, the strongest moments are picked from what is said, and each clip gets its own title. Otherwise the clips are spread across the video and each starts at the nearest pause in speech.</p>
+<p><strong>Where captions come from.</strong> From the captions file if you add one. Without a file, the server transcribes the speech if <code>ELEVENLABS_API_KEY</code> is set. With neither, clips are made without captions and the result says so.</p>
+<p><strong>Framing.</strong> A landscape video is cropped to the centre. A video that is already vertical is fitted instead. The crop does not follow a speaker.</p>
+<p>Each finished clip can be played on the page. <strong>Start a post</strong> opens the composer with that clip loaded. Clips scheduled automatically go to the approval queue when it is on.</p>
+<p>Rendering uses the server&#39;s processor and takes roughly as long as the clips are, in total, on a small machine.</p>
+<h2>Library</h2>
+<p>Every video and picture stored here, newest first, with how much space they use in total.</p>
+<table>
+<thead>
+<tr>
+<th>Control</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Videos and images</td>
+<td>Show both, or one kind</td>
+</tr>
+<tr>
+<td>New post</td>
+<td>On a video: opens the composer with that video loaded</td>
+</tr>
+<tr>
+<td>Pick</td>
+<td>On an image: tick up to ten, then press <strong>New post with N images</strong> at the top</td>
+</tr>
+<tr>
+<td>Delete</td>
+<td>Removes the stored file. Greyed out while a draft or scheduled post still needs it</td>
+</tr>
+</tbody></table>
+<p>Under each file: its size, length, frame size, when it was uploaded, and how many posts used it. Clips made by the Clips page are marked.</p>
+<p>Deleting a file does not remove posts from the Posts page, and anything already published stays on the platforms. Reshaped copies of a deleted video are deleted with it. Viewers can look but not delete.</p>
+<h2>Brands</h2>
+<p>One brand per channel. A brand holds the accounts, the defaults, and the posting rhythm.</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Name</td>
+<td>Shown everywhere the brand appears. Used to target the brand from the API</td>
+</tr>
+<tr>
+<td>Colour</td>
+<td>The brand&#39;s edge colour on the Calendar and its marker elsewhere</td>
+</tr>
+<tr>
+<td>Accounts</td>
+<td>The accounts that belong to this brand. An account belongs to one brand at a time; ticking it here moves it</td>
+</tr>
+<tr>
+<td>Tags always added</td>
+<td>Added to every post made for this brand</td>
+</tr>
+<tr>
+<td>Description footer</td>
+<td>Added to the end of every description: links, a subscribe line, hashtags</td>
+</tr>
+<tr>
+<td>YouTube defaults</td>
+<td>Visibility, category, made for kids</td>
+</tr>
+<tr>
+<td>Posting slots</td>
+<td>Recurring weekday and time pairs</td>
+</tr>
+<tr>
+<td>Time zone for these slots</td>
+<td>Slots are kept in this zone and follow its daylight-saving changes</td>
+</tr>
+<tr>
+<td>Fill empty slots with evergreen posts</td>
+<td>When a slot in the next day and a half is empty, re-posts one of this brand&#39;s posts marked Evergreen (see Posts)</td>
+</tr>
+<tr>
+<td>Suggest times from results</td>
+<td>Shown after the brand is saved. Lists the times your posts have done best</td>
+</tr>
+<tr>
+<td>Keep these slots tuned automatically</td>
+<td>Lets Crosscast replace the slots with the best-performing times</td>
+</tr>
+</tbody></table>
+<p><strong>How suggested times work.</strong> Each past post is scored as its views divided by the usual views of the same account. Posts are grouped by weekday and hour in the brand&#39;s time zone. A time is suggested when at least two posts share it and they did at least as well as usual. Evidence comes from posts published through Crosscast and from the YouTube channel&#39;s public upload history.</p>
+<p><strong>How automatic tuning works.</strong> Once a day, for brands with the box ticked and at least 12 past posts to learn from, the slots are replaced with the best times. It keeps as many slots as the brand already has, with a minimum of three, and changes nothing when the result would be the same.</p>
+<p>Deleting a brand does not delete its accounts or posts. They lose the brand label.</p>
+<h2>Accounts</h2>
+<p>Connect and look after the channels and profiles you publish to. Access tokens are stored encrypted on your server.</p>
+<p><strong>Connect a platform</strong> lists every connection. One connection to Facebook &amp; Instagram brings in every Page you share and the Instagram account linked to each. One connection to LinkedIn brings in your profile and, when company pages are switched on in Platform setup, each page you administer.</p>
+<table>
+<thead>
+<tr>
+<th>State</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Ready</td>
+<td>The server has that platform&#39;s developer app details. Press <strong>Connect</strong></td>
+</tr>
+<tr>
+<td>Not set up</td>
+<td>The platform&#39;s developer app details are missing. Whoever runs the server adds them on the Platform setup page</td>
+</tr>
+</tbody></table>
+<p><strong>Bluesky</strong> needs no developer app. Press <strong>Connect</strong>, enter your handle and an app password, and press <strong>Connect Bluesky</strong>. Make the app password in Bluesky under Settings, Privacy and security, App passwords. It is used once to sign in and is not stored.</p>
+<p><strong>Connected</strong> lists each account with a health badge.</p>
+<table>
+<thead>
+<tr>
+<th>Badge</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Healthy</td>
+<td>The last check reached the platform and found nothing wrong</td>
+</tr>
+<tr>
+<td>Check</td>
+<td>Something needs a look, such as access expiring soon or a run of failed posts</td>
+</tr>
+<tr>
+<td>Problem</td>
+<td>The platform refused the connection</td>
+</tr>
+<tr>
+<td>Reconnect</td>
+<td>Access was lost. Press Connect for that platform again</td>
+</tr>
+</tbody></table>
+<table>
+<thead>
+<tr>
+<th>Button</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Check connections now</td>
+<td>Runs the health check immediately. It also runs once a day by itself</td>
+</tr>
+<tr>
+<td>Disconnect</td>
+<td>Removes the account from Crosscast. Scheduled posts to it will fail</td>
+</tr>
+</tbody></table>
+<p>What the health check looks at:</p>
+<table>
+<thead>
+<tr>
+<th>Check</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Connection</td>
+<td>A small request to the platform to prove the stored access still works</td>
+</tr>
+<tr>
+<td>Platform restriction</td>
+<td>For TikTok, whether the app is limited to private posts</td>
+</tr>
+<tr>
+<td>Expiry</td>
+<td>Access that cannot renew itself and runs out within 10 days. This mostly affects LinkedIn, which lasts 60 days</td>
+</tr>
+<tr>
+<td>Failures</td>
+<td>Two or more failed posts in the last 7 days</td>
+</tr>
+<tr>
+<td>YouTube quota</td>
+<td>Five or more uploads in the last 24 hours</td>
+</tr>
+</tbody></table>
+<h2>Analytics</h2>
+<p>Results for everything published through Crosscast.</p>
+<table>
+<thead>
+<tr>
+<th>Control</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Period</td>
+<td>The last 7, 30 or 90 days</td>
+</tr>
+<tr>
+<td>Refresh numbers</td>
+<td>Asks every platform for current numbers now. Reload the page after a minute</td>
+</tr>
+<tr>
+<td>Download as CSV</td>
+<td>A spreadsheet file with one row for every post published in the period: title, kind, platform, account, brand, date, link, views, likes, comments, shares</td>
+</tr>
+</tbody></table>
+<table>
+<thead>
+<tr>
+<th>Section</th>
+<th>What it shows</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Totals</td>
+<td>Videos published, posts across platforms, views, likes, comments, shares</td>
+</tr>
+<tr>
+<td>Views gained per day</td>
+<td>New views each day across all posts. Hover a bar for the day&#39;s figure. <strong>Show as table</strong> lists the same numbers</td>
+</tr>
+<tr>
+<td>By platform</td>
+<td>Views and post count for each platform</td>
+</tr>
+<tr>
+<td>Top posts</td>
+<td>The most-viewed posts with a link to each</td>
+</tr>
+</tbody></table>
+<p>Numbers are collected every 6 hours for posts from the last 90 days.</p>
+<table>
+<thead>
+<tr>
+<th>Platform</th>
+<th>What it provides</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>YouTube</td>
+<td>Views, likes, comments</td>
+</tr>
+<tr>
+<td>TikTok</td>
+<td>Views, likes, comments, shares. Public posts only</td>
+</tr>
+<tr>
+<td>X</td>
+<td>Impressions (shown as views), likes, replies, reposts</td>
+</tr>
+<tr>
+<td>Instagram</td>
+<td>Likes and comments. Views only when the app has the insights permission</td>
+</tr>
+<tr>
+<td>Facebook</td>
+<td>Likes and comments. Views when Facebook returns them</td>
+</tr>
+<tr>
+<td>LinkedIn</td>
+<td>Nothing</td>
+</tr>
+<tr>
+<td>Threads</td>
+<td>Views, likes, replies, reposts and quotes</td>
+</tr>
+<tr>
+<td>Bluesky</td>
+<td>Likes, replies, reposts and quotes. Bluesky does not report views</td>
+</tr>
+<tr>
+<td>Pinterest</td>
+<td>Nothing</td>
+</tr>
+</tbody></table>
+<p>A dash means the platform did not provide that figure.</p>
+<h3>Followers</h3>
+<p>A card on the Analytics page with one row per connected account: followers now, the change over 7 days, the change since the start of the chosen period, and a small trend line. Counts are taken once a day, so changes fill in over the following days. <strong>Count now</strong> takes a reading straight away. YouTube, Instagram, Facebook, Threads, X, Bluesky and Pinterest report followers; TikTok and LinkedIn do not through this app. A YouTube channel that hides its subscriber count shows nothing.</p>
+<h3>YouTube channel analytics</h3>
+<p>At the bottom of the Analytics page. These are the channel&#39;s own figures from YouTube, for the whole channel, not only what was posted through Crosscast.</p>
+<table>
+<thead>
+<tr>
+<th>Control</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Channel</td>
+<td>Which connected YouTube channel, when there is more than one</td>
+</tr>
+<tr>
+<td>7, 28, 90 days</td>
+<td>The period. It ends two days ago, because YouTube&#39;s figures take about two days to settle</td>
+</tr>
+<tr>
+<td>Retention</td>
+<td>Opens a video&#39;s retention curve</td>
+</tr>
+</tbody></table>
+<table>
+<thead>
+<tr>
+<th>Figure</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Views</td>
+<td>Views in the period</td>
+</tr>
+<tr>
+<td>Watch time</td>
+<td>Hours watched</td>
+</tr>
+<tr>
+<td>Average view</td>
+<td>How long a view lasts on average, and what share of the video that is</td>
+</tr>
+<tr>
+<td>Subscribers</td>
+<td>Gained minus lost</td>
+</tr>
+<tr>
+<td>Impressions</td>
+<td>How many times a thumbnail was shown on YouTube. Shown as n/a when YouTube does not report it for the channel</td>
+</tr>
+<tr>
+<td>Click-through rate</td>
+<td>The share of impressions that became a view</td>
+</tr>
+<tr>
+<td>Where views came from</td>
+<td>YouTube search, suggested videos, home and subscriptions, other websites, and so on, with each one&#39;s share</td>
+</tr>
+<tr>
+<td>Most-watched videos</td>
+<td>The ten most-viewed videos in the period, each with watch time, average view, impressions, click-through rate and subscribers gained</td>
+</tr>
+</tbody></table>
+<p><strong>Retention.</strong> The curve runs from the start of the video on the left to the end on the right. Its height is the share of viewers still watching. Point at the line for exact figures. Below it, the text gives the share still watching halfway and at the end, and where the sharpest fall is. <strong>Show as table</strong> lists the same numbers and how the video compares with similar videos at each point.</p>
+<p>A channel connected before version 0.7 shows a message asking you to connect YouTube again. That grants the permission these figures need.</p>
+<h2>Reports</h2>
+<p>A results page to send to a client or a manager. Anyone with the link can open it without an account, and it prints cleanly to paper or PDF.</p>
+<h3>New report link</h3>
+<table>
+<thead>
+<tr>
+<th>Control</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Title</td>
+<td>The heading of the report. Left empty, it is the brand&#39;s name and the period</td>
+</tr>
+<tr>
+<td>Brand</td>
+<td>One brand, or everything in the workspace</td>
+</tr>
+<tr>
+<td>Period</td>
+<td>The last 7, 30 or 90 days</td>
+</tr>
+<tr>
+<td>Create link</td>
+<td>Makes the link</td>
+</tr>
+</tbody></table>
+<p>The report always shows the most recent period of that length, so one link stays current. Owners and admins create and delete links.</p>
+<h3>How reports are signed</h3>
+<table>
+<thead>
+<tr>
+<th>Control</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Name shown as the author</td>
+<td>Your business&#39;s name on the report. Left empty, the workspace&#39;s name</td>
+</tr>
+<tr>
+<td>Add your logo</td>
+<td>A PNG, JPEG or WebP shown at the top in place of the name</td>
+</tr>
+<tr>
+<td>Show &quot;Made with Crosscast&quot;</td>
+<td>Untick to remove the line at the bottom</td>
+</tr>
+</tbody></table>
+<h3>Report links</h3>
+<table>
+<thead>
+<tr>
+<th>Control</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Copy link</td>
+<td>Copies the address to send</td>
+</tr>
+<tr>
+<td>Open</td>
+<td>Opens the report</td>
+</tr>
+<tr>
+<td>Opened</td>
+<td>How many times the link has been opened, and when it last was</td>
+</tr>
+<tr>
+<td>Delete</td>
+<td>The link stops working at once</td>
+</tr>
+</tbody></table>
+<h3>Emailing a report</h3>
+<p>Under each link, owners and admins can enter one or more email addresses and choose <strong>Every week</strong> or <strong>Every month</strong>. Each email carries the headline numbers, the three most-viewed posts, and a button to the full report. This needs email to be set up on the server.</p>
+<h3>What a report shows</h3>
+<p>Posts published, views, likes, comments and shares for the period, with the period before for comparison. Views gained each day. A table by platform. The ten most-viewed posts, each linked to the post. <strong>Print or save as PDF</strong> is at the top right and does not appear on the printed page.</p>
+<p>A report shows results only. It never shows drafts, schedules, account details or the people in the workspace.</p>
+<h2>Links &amp; affiliates</h2>
+<p>Short links that count their clicks, the affiliate programmes you belong to, and what each has earned and paid.</p>
+<p>Tracked links are opened by your audience, so they work only when this app is on an address the public internet can reach. A notice at the top says so when it is not. Programmes, earnings and payouts work either way.</p>
+<h3>The figures at the top</h3>
+<table>
+<thead>
+<tr>
+<th>Figure</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Clicks</td>
+<td>Visits through your short links in the period. Link previews and crawlers are not counted</td>
+</tr>
+<tr>
+<td>Earned</td>
+<td>Earnings entered or imported for the period, across all programmes</td>
+</tr>
+<tr>
+<td>Earned per click</td>
+<td>Earnings divided by clicks on affiliate links</td>
+</tr>
+<tr>
+<td>Still owed to you</td>
+<td>Everything ever earned, less everything recorded as paid out</td>
+</tr>
+</tbody></table>
+<h3>Programmes</h3>
+<p>One row for each affiliate programme you belong to.</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Name, Network</td>
+<td>What it is called and who runs it</td>
+</tr>
+<tr>
+<td>Commission, in your words</td>
+<td>A reminder of the terms, such as &quot;4% of sales, 30-day cookie&quot;</td>
+</tr>
+<tr>
+<td>Pays out at</td>
+<td>The balance at which the programme pays you. The bar shows how close you are</td>
+</tr>
+<tr>
+<td>Currency</td>
+<td>A three-letter code such as USD or GBP</td>
+</tr>
+<tr>
+<td>Where you sign in to it</td>
+<td>A link to the programme&#39;s own dashboard</td>
+</tr>
+<tr>
+<td>Notes</td>
+<td>Anything worth remembering</td>
+</tr>
+<tr>
+<td>I am still in this programme</td>
+<td>Untick to keep its history but mark it as left</td>
+</tr>
+</tbody></table>
+<table>
+<thead>
+<tr>
+<th>Button</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Add a programme, Edit</td>
+<td>Opens the form</td>
+</tr>
+<tr>
+<td>Import report</td>
+<td>Reads the earnings file the programme lets you download</td>
+</tr>
+<tr>
+<td>Delete</td>
+<td>Removes the programme with its earnings and payouts. Its links stay as ordinary tracked links</td>
+</tr>
+</tbody></table>
+<p><strong>Importing a report.</strong> Choose the CSV file from the programme. It needs a column with the date and a column with what you earned (headed, for example, Earnings, Commission or Fees). A column of orders and a column with a tracking id are used when present; a tracking id that matches one of your links&#39; codes or names ties the earnings to that link. Rows without a date or an amount, such as a totals row, are skipped. Importing the same days again replaces what was imported before for those days, so nothing is counted twice. Entries you typed in are never changed by an import.</p>
+<h3>Links</h3>
+<table>
+<thead>
+<tr>
+<th>Control</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Name</td>
+<td>What you call the link</td>
+</tr>
+<tr>
+<td>Destination</td>
+<td>The full address it leads to, including your affiliate tag</td>
+</tr>
+<tr>
+<td>Programme</td>
+<td>Choose one to make it an affiliate link</td>
+</tr>
+<tr>
+<td>Create link</td>
+<td>Makes the short address</td>
+</tr>
+<tr>
+<td>Copy</td>
+<td>Copies the short address</td>
+</tr>
+<tr>
+<td>Delete</td>
+<td>The short address stops working everywhere it was posted</td>
+</tr>
+</tbody></table>
+<p>Each link shows its clicks in the period and ever, which platforms they came from, and (for affiliate links) what it earned. &quot;Shared directly&quot; means the short address was used outside a post made here. <strong>Posts that sent the most clicks</strong> lists the posts behind them.</p>
+<p>Put a link in a post with <strong>Insert a tracked link</strong> in the composer, or paste its short address anywhere in the text.</p>
+<h3>Add earnings, Record a payout</h3>
+<table>
+<thead>
+<tr>
+<th>Control</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Add earnings</td>
+<td>A programme, optionally one of its links, a date, an amount and a number of orders</td>
+</tr>
+<tr>
+<td>Record a payout</td>
+<td>When a programme pays you: the programme, the date and the amount. What is owed goes down by that amount</td>
+</tr>
+<tr>
+<td>Delete</td>
+<td>Removes one entry</td>
+</tr>
+</tbody></table>
+<h3>Disclosure line</h3>
+<p>Owners and admins set one line that is added to a post automatically when the post contains one of your affiliate links and does not already say it. Leave it empty to add nothing.</p>
+<h2>Keyword research</h2>
+<p>Shows how much demand a YouTube search term has and how hard it is to rank for.</p>
+<table>
+<thead>
+<tr>
+<th>Control</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Keyword box</td>
+<td>The search phrase to research</td>
+</tr>
+<tr>
+<td>Two-letter box</td>
+<td>The country, as a code such as US or GB</td>
+</tr>
+<tr>
+<td>Research</td>
+<td>Runs the lookup. A repeat lookup within 24 hours is served from the saved result</td>
+</tr>
+<tr>
+<td>Track keyword</td>
+<td>Adds the keyword to the tracked list</td>
+</tr>
+<tr>
+<td>Use in a post</td>
+<td>Opens the composer with this keyword as the target</td>
+</tr>
+</tbody></table>
+<table>
+<thead>
+<tr>
+<th>Result</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Overall</td>
+<td>0 to 100. High demand and low competition score best</td>
+</tr>
+<tr>
+<td>Search demand</td>
+<td>0 to 100. How quickly the current top results collect views, and how many results exist</td>
+</tr>
+<tr>
+<td>Competition</td>
+<td>0 to 100, lower is better. How large the ranking channels are, how many titles already use the phrase, and whether small channels appear</td>
+</tr>
+<tr>
+<td>Related keywords</td>
+<td>From YouTube&#39;s search suggestions and from tags the top videos share. Click one to research it</td>
+</tr>
+<tr>
+<td>Questions people search</td>
+<td>Suggestions beginning with how, why and what</td>
+</tr>
+<tr>
+<td>Who ranks now</td>
+<td>The top results, with each channel&#39;s size</td>
+</tr>
+</tbody></table>
+<p>YouTube does not publish search volumes. These scores are estimates from public results.</p>
+<p><strong>Tracked keywords</strong> appear when no result is open.</p>
+<table>
+<thead>
+<tr>
+<th>Column</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Overall, Demand, Competition</td>
+<td>The latest scores. The figure in brackets is the change since tracking began</td>
+</tr>
+<tr>
+<td>Overall trend</td>
+<td>A small line of the score over time</td>
+</tr>
+<tr>
+<td>Your rank</td>
+<td>Where a video from your connected YouTube channel appears in the top 25 results</td>
+</tr>
+<tr>
+<td>Checked</td>
+<td>When it was last looked up</td>
+</tr>
+<tr>
+<td>Stop</td>
+<td>Stops tracking and removes its history</td>
+</tr>
+</tbody></table>
+<p>Tracked keywords are re-checked once a week, at most 25 a day. You can track up to 40.</p>
+<h2>Title tests</h2>
+<p>Tries a second title or thumbnail on a YouTube video and keeps the better one.</p>
+<table>
+<thead>
+<tr>
+<th>Control</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Channel</td>
+<td>A connected YouTube account</td>
+</tr>
+<tr>
+<td>Video</td>
+<td>One of the channel&#39;s 50 latest uploads</td>
+</tr>
+<tr>
+<td>Days each</td>
+<td>How long each version runs: 1, 2, 3, 5, 7 or 14 days</td>
+</tr>
+<tr>
+<td>Version A</td>
+<td>The title that is live now</td>
+</tr>
+<tr>
+<td>Upload current thumbnail</td>
+<td>Lets Crosscast restore the original thumbnail if A wins. YouTube does not hand the current one back</td>
+</tr>
+<tr>
+<td>Version B</td>
+<td>A different title, a different thumbnail, or both</td>
+</tr>
+<tr>
+<td>Start the test</td>
+<td>Begins the first phase</td>
+</tr>
+<tr>
+<td>Stop</td>
+<td>Ends a running test and puts version A back</td>
+</tr>
+</tbody></table>
+<p><strong>How a test runs.</strong> Version A stays live for the chosen number of days. Crosscast then switches the video to version B for the same number of days. At the end it compares views per day, keeps the winner on the video, and marks it <strong>Kept</strong>. A tie keeps the original.</p>
+<p>The two versions run one after the other, because YouTube&#39;s API cannot show both at once. This is fair for videos more than a week old, where daily views are steady. On a new upload the first version gets the launch spike.</p>
+<p>Only one test can run on a video at a time.</p>
+<h2>Rescue</h2>
+<p>Videos from the last year that did well under your channel&#39;s norm and are worth a second attempt.</p>
+<p>A video is listed when it was published between 1 and 52 weeks ago and got 0.7× your usual views or less. Videos that match a keyword you track come first, because you already know there is search demand for them.</p>
+<table>
+<thead>
+<tr>
+<th>Element</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>× your usual</td>
+<td>The video&#39;s views divided by your channel&#39;s usual views for that format</td>
+</tr>
+<tr>
+<td>matches &quot;keyword&quot;</td>
+<td>A tracked keyword appears in the title, description or tags</td>
+</tr>
+<tr>
+<td>Score dial</td>
+<td>The SEO score of the video as it stands</td>
+</tr>
+<tr>
+<td>Bullet list</td>
+<td>The three changes that would add the most points</td>
+</tr>
+<tr>
+<td>Rewrite</td>
+<td>Opens the editor</td>
+</tr>
+<tr>
+<td>Suggest a rewrite</td>
+<td>Writes a new title, description and tags that keep the subject and facts the same</td>
+</tr>
+<tr>
+<td>Update on YouTube</td>
+<td>Changes the live video&#39;s title, description and tags</td>
+</tr>
+<tr>
+<td>rewritten … ago</td>
+<td>You have already updated this video from here</td>
+</tr>
+</tbody></table>
+<p>Updating asks for confirmation first. The video keeps its views, comments and link.</p>
+<h2>Competitors</h2>
+<p>Track channels in your niche and see which of their videos are beating their own norm.</p>
+<table>
+<thead>
+<tr>
+<th>Control</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Track channel</td>
+<td>Paste a channel URL, an @handle or a channel ID. Up to 50 channels</td>
+</tr>
+<tr>
+<td>Channels tab</td>
+<td>One row per channel</td>
+</tr>
+<tr>
+<td>Outlier videos tab</td>
+<td>Videos from the last 60 days that got at least 1.5× their channel&#39;s usual views</td>
+</tr>
+<tr>
+<td>Remove</td>
+<td>Stops tracking the channel</td>
+</tr>
+</tbody></table>
+<table>
+<thead>
+<tr>
+<th>Column</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Subscribers</td>
+<td>The current count</td>
+</tr>
+<tr>
+<td>30-day subs, 30-day views</td>
+<td>The change since the oldest snapshot within 30 days. These fill in as daily snapshots build up</td>
+</tr>
+<tr>
+<td>Uploads / 30d</td>
+<td>How many videos they published in the last 30 days</td>
+</tr>
+<tr>
+<td>Median views</td>
+<td>The typical views of their recent uploads</td>
+</tr>
+</tbody></table>
+<p>Click a channel to open it.</p>
+<table>
+<thead>
+<tr>
+<th>Section</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Recent uploads, best performers first</td>
+<td>Their last 50 uploads, with each one&#39;s multiple of the channel&#39;s usual views</td>
+</tr>
+<tr>
+<td>Make my version</td>
+<td>Opens the composer with that video&#39;s title as the topic</td>
+</tr>
+<tr>
+<td>Words they put in titles</td>
+<td>The words and phrases that recur. Click one to research it as a keyword</td>
+</tr>
+<tr>
+<td>Tags they use most</td>
+<td>Click one to research it</td>
+</tr>
+<tr>
+<td>Refresh</td>
+<td>Reads the channel again now. It also refreshes once a day</td>
+</tr>
+</tbody></table>
+<h2>Trends</h2>
+<p>What is trending on YouTube right now, ranked by views per hour.</p>
+<table>
+<thead>
+<tr>
+<th>Control</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Two-letter box</td>
+<td>The country</td>
+</tr>
+<tr>
+<td>Category</td>
+<td>All categories, or one such as Education or Gaming</td>
+</tr>
+</tbody></table>
+<p><strong>Recurring topics in titles</strong> and <strong>Shared tags</strong> show what several trending videos have in common. Click one to research it as a keyword. Results are saved for 2 hours.</p>
+<h2>Channel audit</h2>
+<p>A health check of a channel&#39;s last 50 uploads.</p>
+<p>Leave the box blank to audit your connected channel, or enter any channel&#39;s URL or @handle.</p>
+<table>
+<thead>
+<tr>
+<th>Section</th>
+<th>What it shows</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Summary</td>
+<td>Subscribers, median views per video, typical reach against subscribers, uploads per week, engagement rate, days since the last upload, average SEO score</td>
+</tr>
+<tr>
+<td>What to fix first</td>
+<td>Problems in order of importance: thin descriptions, missing tags, long titles, gaps in the schedule, low reach</td>
+</tr>
+<tr>
+<td>When your uploads do best</td>
+<td>Performance by weekday and by three-hour window, in your local time. Faded bars have fewer than 3 videos and are hints only</td>
+</tr>
+<tr>
+<td>Shorts vs. long-form</td>
+<td>Median views for each, when the channel has both</td>
+</tr>
+<tr>
+<td>Videos with the weakest metadata</td>
+<td>The ten lowest SEO scores with the top fixes for each</td>
+</tr>
+<tr>
+<td>Breakouts to build on</td>
+<td>Videos that got at least twice the channel&#39;s usual views</td>
+</tr>
+</tbody></table>
+<h2>Video ideas</h2>
+<p>Ideas based on evidence: your own best videos, competitor videos that are over-performing, and current trends.</p>
+<table>
+<thead>
+<tr>
+<th>Control</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Describe your channel</td>
+<td>One sentence about what the channel covers. Saved for next time</td>
+</tr>
+<tr>
+<td>Get ideas now</td>
+<td>Generates a fresh set</td>
+</tr>
+<tr>
+<td>Write a fresh digest every morning</td>
+<td>Turns the daily digest on or off</td>
+</tr>
+<tr>
+<td>Research &quot;keyword&quot;</td>
+<td>Opens Keyword research for that idea&#39;s suggested phrase</td>
+</tr>
+<tr>
+<td>Start a post</td>
+<td>Opens the composer with the idea&#39;s title and keyword</td>
+</tr>
+</tbody></table>
+<p>Each idea says why it should work and what it was inspired by. Daily digests are listed underneath, newest first.</p>
+<p>With no AI key on the server, this lists competitor videos worth answering instead of written ideas.</p>
+<h2>Script writer</h2>
+<p>From a topic to something you can record from.</p>
+<table>
+<thead>
+<tr>
+<th>Control</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>What is the video about</td>
+<td>The topic, in a sentence</td>
+</tr>
+<tr>
+<td>Search phrase to aim for</td>
+<td>Optional. The keyword the titles should work for</td>
+</tr>
+<tr>
+<td>Length</td>
+<td>1 to 20 minutes. The script is written to about 150 words a minute</td>
+</tr>
+<tr>
+<td>Style</td>
+<td>Optional. For example &quot;calm documentary narration&quot;</td>
+</tr>
+<tr>
+<td>Write the script</td>
+<td>Produces the draft</td>
+</tr>
+</tbody></table>
+<table>
+<thead>
+<tr>
+<th>Result</th>
+<th>What it is</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Title options</td>
+<td>Five titles, and a few words for the thumbnail</td>
+</tr>
+<tr>
+<td>Start a post with the first title</td>
+<td>Opens the composer with that title</td>
+</tr>
+<tr>
+<td>Opening</td>
+<td>The first lines, written to hold the viewer</td>
+</tr>
+<tr>
+<td>Outline</td>
+<td>The sections and their points</td>
+</tr>
+<tr>
+<td>Script</td>
+<td>The full text, with a word count and spoken length. <strong>Copy the script</strong> copies it</td>
+</tr>
+</tbody></table>
+<p>Anything marked <strong>[CHECK: …]</strong> in the script is a fact to verify before recording. The writer does not look things up, and it is told to mark facts it is not sure of rather than invent them. Without an AI key on the server the page gives a starting outline only.</p>
+<h2>Coach</h2>
+<p>A chat that answers from your own data.</p>
+<p>It can see your connected channel&#39;s audit, your tracked competitors and their over-performing videos, your tracked keywords, and the results of what you published in the last 30 days. It says so when the data needed for an answer is missing.</p>
+<table>
+<thead>
+<tr>
+<th>Control</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Suggested questions</td>
+<td>Shown when the conversation is empty</td>
+</tr>
+<tr>
+<td>Ask</td>
+<td>Sends your question</td>
+</tr>
+<tr>
+<td>Clear conversation</td>
+<td>Deletes the conversation history</td>
+</tr>
+</tbody></table>
+<p>The coach needs an AI key on the server. It remembers the last 12 messages of the conversation.</p>
+<h2>API &amp; settings</h2>
+<p>Automation, approvals and the server itself.</p>
+<h3>API keys</h3>
+<p>A key lets a script or an automation tool act for this workspace.</p>
+<table>
+<thead>
+<tr>
+<th>Action</th>
+<th>Detail</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Create key</td>
+<td>Name it after where it will be used. The full key is shown once; copy it then</td>
+</tr>
+<tr>
+<td>Revoke</td>
+<td>The key stops working immediately</td>
+</tr>
+</tbody></table>
+<p>Each key shows when it was last used.</p>
+<h3>Post by API</h3>
+<p>The full reference is on the <strong>API</strong> tab of Documentation &amp; FAQ. Each API key may make 120 requests a minute.</p>
+<p>Two examples you can copy. The first uploads a file; the second hands over a link.</p>
+<table>
+<thead>
+<tr>
+<th>Field</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>video</code> or <code>video_url</code></td>
+<td>The file, or a direct link the server downloads</td>
+</tr>
+<tr>
+<td><code>image_urls</code></td>
+<td>JSON version only. A list of direct links to pictures, for an image post</td>
+</tr>
+<tr>
+<td><code>text</code></td>
+<td>JSON version only. The words of a text post, when there is no video or image</td>
+</tr>
+<tr>
+<td><code>thumbnail</code></td>
+<td>Optional image for YouTube</td>
+</tr>
+<tr>
+<td><code>title</code>, <code>description</code>, <code>tags</code></td>
+<td>The text. Tags are comma separated in the form version and a list in the JSON version</td>
+</tr>
+<tr>
+<td><code>platform[]</code></td>
+<td>Post to every connected account on those platforms</td>
+</tr>
+<tr>
+<td><code>account_id[]</code></td>
+<td>Post to specific accounts</td>
+</tr>
+<tr>
+<td><code>brand</code></td>
+<td>A brand&#39;s name or id. Posts to its accounts with its defaults</td>
+</tr>
+<tr>
+<td><code>scheduled_date</code></td>
+<td>A date and time in ISO 8601 form, or <code>next_slot</code> for the brand&#39;s next open slot. Leave out to post now</td>
+</tr>
+<tr>
+<td><code>options</code></td>
+<td>Settings per platform, such as YouTube visibility</td>
+</tr>
+<tr>
+<td><code>require_approval</code></td>
+<td><code>true</code> holds this one post for approval</td>
+</tr>
+</tbody></table>
+<p><code>GET /api/v1/posts/&lt;id&gt;</code> returns the status and link for each platform.</p>
+<h3>Webhooks and chat alerts</h3>
+<p>Be told when something happens.</p>
+<table>
+<thead>
+<tr>
+<th>Where to send</th>
+<th>What arrives</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>An automation tool</td>
+<td>Signed JSON at your URL, for n8n, Make or your own code</td>
+</tr>
+<tr>
+<td>A Slack channel</td>
+<td>A readable message. Paste the channel&#39;s incoming webhook address</td>
+</tr>
+<tr>
+<td>A Discord channel</td>
+<td>A readable message. Paste the channel&#39;s webhook address</td>
+</tr>
+<tr>
+<td>A Telegram chat</td>
+<td>A readable message. Enter your bot&#39;s token (from @BotFather) and the chat&#39;s id</td>
+</tr>
+</tbody></table>
+<table>
+<thead>
+<tr>
+<th>Event</th>
+<th>When it fires</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>A post is published</td>
+<td>Once for each platform that succeeds</td>
+</tr>
+<tr>
+<td>A post fails</td>
+<td>Once for each platform that fails for good</td>
+</tr>
+<tr>
+<td>A post is waiting for approval</td>
+<td>A post entered the approval queue</td>
+</tr>
+<tr>
+<td>The daily ideas digest is ready</td>
+<td>Each morning, with the ideas</td>
+</tr>
+<tr>
+<td>A title test finishes</td>
+<td>With the winner</td>
+</tr>
+<tr>
+<td>An account needs attention</td>
+<td>When a health check gets worse, not on every check</td>
+</tr>
+<tr>
+<td>A new comment arrives</td>
+<td>Once for each new comment found on a published post</td>
+</tr>
+</tbody></table>
+<table>
+<thead>
+<tr>
+<th>Control</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Add</td>
+<td>Saves it. For an automation tool the signing secret is shown once</td>
+</tr>
+<tr>
+<td>Send test</td>
+<td>Sends a test and shows whether it was accepted</td>
+</tr>
+<tr>
+<td>Remove</td>
+<td>Deletes it</td>
+</tr>
+</tbody></table>
+<p>A chat address lets anyone holding it post to that channel, so once saved only its host is shown. JSON calls carry <code>X-Crosscast-Signature: sha256=…</code>, the HMAC-SHA256 of the request body using the secret. A call that is not accepted is tried three more times, a few minutes apart. The exact contents of each event are on the <strong>API</strong> tab of this page.</p>
+<h3>Approval</h3>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>Which posts wait on the Approvals page</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>None</td>
+<td>Nothing waits unless its author ticks <strong>Send for approval first</strong></td>
+</tr>
+<tr>
+<td>Posts that arrive without a person</td>
+<td>Posts from the API, AI agents and scheduled clips</td>
+</tr>
+<tr>
+<td>Those, and every post made by an editor</td>
+<td>The above, plus anything an editor creates. Owners&#39; and admins&#39; own posts go straight out</td>
+</tr>
+</tbody></table>
+<p><strong>Approval links for clients.</strong> A link a client opens to approve or send back the posts that are waiting, with no account.</p>
+<table>
+<thead>
+<tr>
+<th>Control</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Who is it for</td>
+<td>A name for the link, shown to your team beside each decision</td>
+</tr>
+<tr>
+<td>Brand</td>
+<td>Limit the link to one brand&#39;s posts, or all brands</td>
+</tr>
+<tr>
+<td>Create link, Copy link, Open</td>
+<td>Make it and send it</td>
+</tr>
+<tr>
+<td>Delete</td>
+<td>The link stops working at once</td>
+</tr>
+</tbody></table>
+<p>On the client&#39;s page each waiting post shows its video, picture or text, where it will go and when, and any notes. The client types their name, then presses <strong>Approve</strong> or <strong>Send back</strong>. Sending back needs a note saying what to change. The decision and the note appear on the post, with the client&#39;s name, and in Activity.</p>
+<h3>Announce new YouTube uploads</h3>
+<p>Appears when a YouTube channel is connected. When that channel publishes a new video, a short text post with its link goes out on the accounts you tick.</p>
+<table>
+<thead>
+<tr>
+<th>Control</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Channel</td>
+<td>Which YouTube channel to watch, when there is more than one</td>
+</tr>
+<tr>
+<td>Account boxes</td>
+<td>Where to announce: X, LinkedIn, Facebook, Threads, Bluesky</td>
+</tr>
+<tr>
+<td>What to post</td>
+<td>The text. <code>{title}</code> and <code>{url}</code> are replaced with the video&#39;s title and link</td>
+</tr>
+<tr>
+<td>Also announce videos uploaded through this app</td>
+<td>Off by default, because those are usually already posted elsewhere by the same post</td>
+</tr>
+<tr>
+<td>Save, Stop</td>
+<td>Turns it on, or removes it</td>
+</tr>
+</tbody></table>
+<p>The channel is checked every 30 minutes. Turning it on does not announce videos that are already there. With approvals on, announcements wait for approval.</p>
+<h3>Saved replies and captions</h3>
+<p>Appears once something is saved. Lists every saved reply (made on the Comments page) and saved caption (made in the composer), with <strong>Delete</strong>.</p>
+<h3>AI agent access</h3>
+<p>Crosscast is a Model Context Protocol server, so an AI agent can use it directly. Add the URL shown, as a remote server, with one of your API keys as a Bearer token.</p>
+<table>
+<thead>
+<tr>
+<th>An agent can</th>
+<th>An agent cannot</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>List accounts, brands and posts</td>
+<td>Approve or reject posts</td>
+</tr>
+<tr>
+<td></td>
+<td>Reply to comments</td>
+</tr>
+<tr>
+<td>Read analytics and the overview</td>
+<td>Connect or disconnect accounts</td>
+</tr>
+<tr>
+<td>Research and list tracked keywords</td>
+<td>Change settings</td>
+</tr>
+<tr>
+<td>Read competitor outliers and video ideas</td>
+<td>Delete anything</td>
+</tr>
+<tr>
+<td>Check a title against your history</td>
+<td></td>
+</tr>
+<tr>
+<td>Schedule a post from a video link</td>
+<td></td>
+</tr>
+</tbody></table>
+<h3>Browser extension</h3>
+<p>Puts your scores on YouTube itself, in Chrome, Edge or Brave.</p>
+<table>
+<thead>
+<tr>
+<th>On</th>
+<th>It shows</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>A video</td>
+<td>How it did against that channel&#39;s usual views, views per hour, channel subscribers, its SEO score with the three biggest fixes, and its tags. <strong>Track this channel</strong> adds the channel to Competitors. <strong>Make my version</strong> opens the composer with the video&#39;s title as the topic</td>
+</tr>
+<tr>
+<td>A search</td>
+<td>A button that checks the search phrase: overall, demand and competition scores, related searches, and <strong>Track this keyword</strong>. It is a button because a new keyword uses about 1% of the server&#39;s daily YouTube allowance</td>
+</tr>
+</tbody></table>
+<p>To install it: press <strong>Download the extension</strong>, unzip it into a folder you will keep, open <code>chrome://extensions</code>, turn on <strong>Developer mode</strong>, press <strong>Load unpacked</strong> and choose the folder. Its settings open in a tab: enter the address shown on the card and one of your API keys, then press <strong>Save and test</strong>. Chrome asks you to allow the extension to reach that one address.</p>
+<p>The panel sits at the bottom right of the YouTube page. <strong>Hide</strong> folds it away. It sends only the video&#39;s id or the search phrase to your Crosscast server, and nothing anywhere else. It needs the YouTube Data API key to be set on the server.</p>
+<h3>This server</h3>
+<table>
+<thead>
+<tr>
+<th>Line</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Version</td>
+<td>The build and release that are running</td>
+</tr>
+<tr>
+<td>Publishing worker</td>
+<td>Whether the part that publishes posts has reported in the last 3 minutes</td>
+</tr>
+<tr>
+<td>Jobs</td>
+<td>Work in progress, work scheduled for later, and failures in the last 7 days</td>
+</tr>
+<tr>
+<td>Last database backup</td>
+<td>When <code>deploy/backup.sh</code> last ran. Marked for checking when older than 8 days</td>
+</tr>
+<tr>
+<td>Storage</td>
+<td>Stored video files and database size</td>
+</tr>
+</tbody></table>
+<p><strong>Export my data</strong> downloads everything in the workspace as one file: brands, accounts, posts and their results, tracked keywords, competitors, title tests, idea digests and webhooks. Passwords, access tokens and the video files are not included.</p>
+<h3>Server setup</h3>
+<p>Shows which platform connections and growth features are switched on. Each needs a value in the server&#39;s <code>.env</code> file.</p>
+<h2>Team</h2>
+<p>The people who can work in this workspace, and the other workspaces you belong to.</p>
+<h3>People</h3>
+<p>Everyone in the workspace, with their role. Owners and admins can change a role or remove someone.</p>
+<table>
+<thead>
+<tr>
+<th>Role</th>
+<th>Can do</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>owner</td>
+<td>Everything, including billing and deleting the workspace</td>
+</tr>
+<tr>
+<td>admin</td>
+<td>Everything except billing: connect accounts, manage keys and webhooks, change settings, invite and remove people</td>
+</tr>
+<tr>
+<td>editor</td>
+<td>Create and schedule posts, reply to comments, use the growth tools</td>
+</tr>
+<tr>
+<td>viewer</td>
+<td>Look at everything, change nothing</td>
+</tr>
+</tbody></table>
+<p>A workspace always keeps at least one owner. Only an owner can make someone else an owner.</p>
+<h3>Invite someone</h3>
+<table>
+<thead>
+<tr>
+<th>Control</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Email address</td>
+<td>Who the invite is for. Only that address can accept it</td>
+</tr>
+<tr>
+<td>Role</td>
+<td>viewer, editor or admin</td>
+</tr>
+<tr>
+<td>Create invite</td>
+<td>Makes a link that is good for 14 days. It is shown once so you can copy it, and emailed when email is set up on the server</td>
+</tr>
+<tr>
+<td>Cancel invite</td>
+<td>The link stops working</td>
+</tr>
+</tbody></table>
+<p>Someone new chooses a name and password when they open the link. Someone who already has an account signs in, opens the link again, and accepts. Inviting the same address again replaces the earlier link.</p>
+<h3>Your workspaces</h3>
+<p>Each workspace has its own accounts, brands, posts, results and people. Use one per client or business.</p>
+<table>
+<thead>
+<tr>
+<th>Control</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Switch to this</td>
+<td>Opens that workspace</td>
+</tr>
+<tr>
+<td>New workspace, Create and open</td>
+<td>Makes a workspace with you as its owner and opens it</td>
+</tr>
+</tbody></table>
+<h3>This workspace</h3>
+<table>
+<thead>
+<tr>
+<th>Control</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Name, Rename</td>
+<td>Changes the workspace&#39;s name</td>
+</tr>
+<tr>
+<td>Delete workspace</td>
+<td>Owner only. Removes its accounts, brands, posts, results and stored files for everyone. You type the name to confirm. A workspace with a running paid plan must be cancelled first</td>
+</tr>
+</tbody></table>
+<h2>Activity</h2>
+<p>A record of changes in this workspace: who did it, what they did, and when. Shown to owners and admins.</p>
+<table>
+<thead>
+<tr>
+<th>Control</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Person</td>
+<td>Show one person&#39;s changes only. Appears when more than one person has made changes</td>
+</tr>
+<tr>
+<td>When</td>
+<td>Hover for the exact date and time</td>
+</tr>
+</tbody></table>
+<p>Recorded: posts published, scheduled, saved as drafts, edited, cancelled, approved, rejected and removed; brands created, changed and deleted; accounts connected and disconnected; API keys and webhooks added and removed; invites, role changes and removals; settings changes; comment replies; title tests; clips; report links; files deleted. Things done through an API key are recorded as &quot;An API key&quot;. The last 200 changes are shown.</p>
+<h2>Plan &amp; billing</h2>
+<p>What this workspace is allowed to use and how much it has used.</p>
+<table>
+<thead>
+<tr>
+<th>Part</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Current plan</td>
+<td>The plan in force. <strong>Self-hosted</strong> means nothing is limited</td>
+</tr>
+<tr>
+<td>Used and allowed</td>
+<td>Connected accounts, posts this month, AI requests this month, people (including open invites), and brands</td>
+</tr>
+<tr>
+<td>Manage payment, invoices, cancel</td>
+<td>Opens the payment provider&#39;s page for the card on file, past invoices and cancelling. Owner only</td>
+</tr>
+<tr>
+<td>Plan cards</td>
+<td>Each plan with its price and limits. The button starts a free trial, chooses the plan, or changes to it</td>
+</tr>
+</tbody></table>
+<p>When a limit is reached, the action that would go over it is refused with a message that names the limit. Nothing already scheduled is affected.</p>
+<p>Paid plans exist only when the server has Stripe details. Without them every workspace is unlimited and this page says so. On a server with paid plans, the first workspace ever created (the server owner&#39;s) stays unlimited, and every new workspace starts on Free.</p>
+<table>
+<thead>
+<tr>
+<th>Plan</th>
+<th>Accounts</th>
+<th>Posts a month</th>
+<th>AI requests a month</th>
+<th>People</th>
+<th>Brands</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Free</td>
+<td>2</td>
+<td>10</td>
+<td>20</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Creator</td>
+<td>6</td>
+<td>100</td>
+<td>300</td>
+<td>1</td>
+<td>3</td>
+</tr>
+<tr>
+<td>Pro</td>
+<td>15</td>
+<td>500</td>
+<td>1,500</td>
+<td>3</td>
+<td>10</td>
+</tr>
+<tr>
+<td>Agency</td>
+<td>60</td>
+<td>3,000</td>
+<td>6,000</td>
+<td>15</td>
+<td>50</td>
+</tr>
+</tbody></table>
+<p>Cancelling keeps the plan until the end of the period already paid for, then the workspace returns to Free.</p>
+<h2>Platform setup</h2>
+<p>Shown only to the person who runs the server (the owner of the first workspace created on it). It replaces editing the server&#39;s <code>.env</code> file for platform details.</p>
+<p>Each platform needs a developer app registered in your name on that platform&#39;s own site. This page lists, for each one, where to go, what to switch on, the redirect address to register, and two boxes for the values the platform gives you.</p>
+<table>
+<thead>
+<tr>
+<th>Control</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Redirect address to register</td>
+<td>Copy this into the platform&#39;s settings exactly</td>
+</tr>
+<tr>
+<td>The two boxes</td>
+<td>The app&#39;s ID and secret. A saved secret is never shown again; the box says it is saved</td>
+</tr>
+<tr>
+<td>Save</td>
+<td>Stores the values encrypted and puts them to use at once. No restart</td>
+</tr>
+<tr>
+<td>Go to Accounts to connect</td>
+<td>Appears once both values are set</td>
+</tr>
+<tr>
+<td>Clear saved values</td>
+<td>Removes what was saved here. A value in the <code>.env</code> file, if any, is used again</td>
+</tr>
+<tr>
+<td>Keys for the growth tools</td>
+<td>The YouTube Data API key, the AI key and the ElevenLabs key</td>
+</tr>
+<tr>
+<td>Set in the server&#39;s .env file</td>
+<td>Whether email, paid plans and bucket storage are on. Those three are set in <code>.env</code> only</td>
+</tr>
+</tbody></table>
+<p>The note under each platform says what the platform&#39;s own review allows before and after approval. Bluesky needs no developer app.</p>
+<h2>Admin</h2>
+<p>Shown only to the person who runs the server. Every workspace on it.</p>
+<table>
+<thead>
+<tr>
+<th>Column</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Workspace</td>
+<td>Its name and its owner&#39;s email address</td>
+</tr>
+<tr>
+<td>Plan</td>
+<td>The plan it is on. Changing it here is a gift or a correction; it lasts until the workspace&#39;s own subscription next changes</td>
+</tr>
+<tr>
+<td>People, Accounts</td>
+<td>How many people belong to it and how many accounts are connected</td>
+</tr>
+<tr>
+<td>Posts, 30 days</td>
+<td>Posts created in the last 30 days, and how many failed</td>
+</tr>
+<tr>
+<td>Files</td>
+<td>Space its stored files use</td>
+</tr>
+<tr>
+<td>Last used</td>
+<td>When someone in it last used the app</td>
+</tr>
+</tbody></table>
+<table>
+<thead>
+<tr>
+<th>Button</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Suspend</td>
+<td>Asks for a reason, which the workspace&#39;s people will see. They can still sign in, look at everything, export their data, pay and leave. Nothing posts, scheduled posts fail with a note, and nothing can be changed</td>
+</tr>
+<tr>
+<td>Lift suspension</td>
+<td>Puts it back to normal. Posts that failed while suspended can be retried</td>
+</tr>
+</tbody></table>
+<p><strong>Referral commissions</strong> appears once someone has earned one. Each time a workspace that signed up through a person&#39;s referral link pays an invoice, that person earns a share. The table shows who is owed what. Pay them however you normally would, then press <strong>Mark as paid</strong>; the app only keeps the count.</p>
+<p>Your own workspace cannot be suspended. The figures at the top count people, workspaces, paying workspaces, posts in 30 days and files stored across the whole server.</p>
+<h2>Your account</h2>
+<p>Your own sign-in. It is the same in every workspace you belong to.</p>
+<table>
+<thead>
+<tr>
+<th>Card</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Profile</td>
+<td>Your name, and whether your email address is confirmed. <strong>Send the confirmation email again</strong> appears when it is not</td>
+</tr>
+<tr>
+<td>Password</td>
+<td>Change your password. Every other browser is signed out</td>
+</tr>
+<tr>
+<td>Two-step sign-in</td>
+<td>Adds a 6-digit code from an authenticator app after your password</td>
+</tr>
+<tr>
+<td>Signed-in browsers</td>
+<td>Every browser your account is signed in on, with when it was last used. <strong>Sign out</strong> ends one; <strong>Sign out the others</strong> ends all but this one</td>
+</tr>
+<tr>
+<td>Email alerts</td>
+<td>Which alert emails you get as an owner or admin</td>
+</tr>
+<tr>
+<td>Refer and earn</td>
+<td>Shown when the service sells paid plans. Your referral link, how many people signed up through it, and what you have earned, been paid and are owed</td>
+</tr>
+<tr>
+<td>Delete my account</td>
+<td>Removes your sign-in and every workspace where you are the only person</td>
+</tr>
+</tbody></table>
+<p><strong>Turning on two-step sign-in.</strong> Press <strong>Set up two-step sign-in</strong>, scan the square code with an authenticator app (or type the key), then enter the 6-digit code the app shows. You are given eight recovery codes. Each one signs you in once if you lose your phone. They are shown only at that moment.</p>
+<p><strong>Email alerts.</strong> Sent when a post fails, a post is waiting for approval, or a connected account needs attention. They need email to be set up on the server.</p>
+<p><strong>Sign in with Google.</strong> Shown on the sign-in page when the server has Google details and the extra redirect address registered (see Platform setup, YouTube). Signing in with a Google account whose verified address matches your account links the two. Two-step sign-in still asks for its code.</p>
+<p><strong>Forgot your password?</strong> The sign-in page has a link. With email set up, a reset link is sent and works for one hour. Without email, whoever runs the server makes a link with <code>sudo ./deploy/account.sh reset-link you@example.com</code>.</p>
+<h2>Platform reference</h2>
+<p>What each platform needs and where its limits are.</p>
+<table>
+<thead>
+<tr>
+<th>Platform</th>
+<th>Needs</th>
+<th>Limits to know</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>YouTube</td>
+<td>A Google Cloud project with the YouTube Data API, the YouTube Analytics API and an OAuth client</td>
+<td>Until the project passes YouTube&#39;s API audit, every upload is forced to private. The default quota allows about 6 uploads a day across all channels</td>
+</tr>
+<tr>
+<td>TikTok</td>
+<td>A TikTok developer app with Login Kit and the Content Posting API</td>
+<td>Until the app passes TikTok&#39;s audit, posts are limited to private (Only me)</td>
+</tr>
+<tr>
+<td>Instagram</td>
+<td>A Meta developer app. The Instagram account must be Business or Creator and linked to a Facebook Page</td>
+<td>Videos post as Reels. Images are collected from this app&#39;s address, so they need the app on the public internet. Serving other people&#39;s accounts needs Meta&#39;s App Review</td>
+</tr>
+<tr>
+<td>Facebook</td>
+<td>The same Meta app</td>
+<td>Posts to Pages, not personal profiles</td>
+</tr>
+<tr>
+<td>Threads</td>
+<td>A Meta app with the Threads use case. It has its own ID and secret</td>
+<td>Images and videos are collected from this app&#39;s address, so they need the app on the public internet. Text posts work anywhere. 500 characters</td>
+</tr>
+<tr>
+<td>X</td>
+<td>An X developer app with OAuth 2.0</td>
+<td>Posting through the API is a paid X plan. Four images per post</td>
+</tr>
+<tr>
+<td>LinkedIn</td>
+<td>A LinkedIn app with Sign In and Share on LinkedIn</td>
+<td>Access lasts 60 days and usually cannot renew itself. Company pages need LinkedIn to approve the Community Management API</td>
+</tr>
+<tr>
+<td>Bluesky</td>
+<td>Nothing. A handle and an app password</td>
+<td>300 characters, four images, images over 1 MB are made smaller automatically</td>
+</tr>
+<tr>
+<td>Pinterest</td>
+<td>A Pinterest developer app</td>
+<td>One image or one video per Pin. Pins from an app with Trial access are visible only to you</td>
+</tr>
+</tbody></table>
+<p>What each platform takes:</p>
+<table>
+<thead>
+<tr>
+<th>Platform</th>
+<th>Video</th>
+<th>Images</th>
+<th>Text only</th>
+<th>Comments inbox</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>YouTube</td>
+<td>Yes</td>
+<td>No</td>
+<td>No</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>TikTok</td>
+<td>Yes</td>
+<td>No</td>
+<td>No</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Instagram</td>
+<td>Yes</td>
+<td>Up to 10</td>
+<td>No</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Facebook</td>
+<td>Yes</td>
+<td>Up to 10</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Threads</td>
+<td>Yes</td>
+<td>Up to 20</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>X</td>
+<td>Yes</td>
+<td>Up to 4</td>
+<td>Yes</td>
+<td>No</td>
+</tr>
+<tr>
+<td>LinkedIn</td>
+<td>Yes</td>
+<td>Up to 20</td>
+<td>Yes</td>
+<td>No</td>
+</tr>
+<tr>
+<td>Bluesky</td>
+<td>Yes</td>
+<td>Up to 4</td>
+<td>Yes</td>
+<td>Yes</td>
+</tr>
+<tr>
+<td>Pinterest</td>
+<td>Yes</td>
+<td>1</td>
+<td>No</td>
+<td>No</td>
+</tr>
+</tbody></table>
+<p>What Crosscast sends to each:</p>
+<table>
+<thead>
+<tr>
+<th>Platform</th>
+<th>Title</th>
+<th>Text</th>
+<th>Tags</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>YouTube</td>
+<td>The title</td>
+<td>The description</td>
+<td>As YouTube tags</td>
+</tr>
+<tr>
+<td>TikTok, Instagram</td>
+<td>Not used on its own</td>
+<td>Title, description and up to 5 hashtags (10 on Instagram), or your custom caption</td>
+<td>As hashtags</td>
+</tr>
+<tr>
+<td>Facebook</td>
+<td>The title (videos)</td>
+<td>The description or your custom text</td>
+<td>Not used</td>
+</tr>
+<tr>
+<td>Threads</td>
+<td>Not used on its own</td>
+<td>Title, description and one hashtag, cut to 500 characters</td>
+<td>The first as a hashtag</td>
+</tr>
+<tr>
+<td>X</td>
+<td>Not used on its own</td>
+<td>Title, description and up to 3 hashtags, cut to 280 characters</td>
+<td>As hashtags</td>
+</tr>
+<tr>
+<td>LinkedIn</td>
+<td>The video&#39;s title</td>
+<td>Title, description and up to 5 hashtags</td>
+<td>As hashtags</td>
+</tr>
+<tr>
+<td>Bluesky</td>
+<td>Not used on its own</td>
+<td>Title, description and up to 4 hashtags, cut to 300 characters</td>
+<td>As hashtags</td>
+</tr>
+<tr>
+<td>Pinterest</td>
+<td>The Pin&#39;s title, up to 100 characters</td>
+<td>The description, up to 800 characters</td>
+<td>Not used</td>
+</tr>
+</tbody></table>
+<h2>How the numbers are calculated</h2>
+<table>
+<thead>
+<tr>
+<th>Number</th>
+<th>How it is worked out</th>
+</tr>
+</thead>
+<tbody><tr>
+<td>Outlier, or × your usual</td>
+<td>A video&#39;s views divided by the median views of the same channel&#39;s recent uploads of the same format (Shorts and long-form are compared separately). Videos under 3 days old are left out of the baseline</td>
+</tr>
+<tr>
+<td>Search demand</td>
+<td>From the median views per day of the top 25 results, plus how many results exist</td>
+</tr>
+<tr>
+<td>Competition</td>
+<td>60% size of the ranking channels, 25% share of titles already using the phrase, 15% absence of channels under 10,000 subscribers</td>
+</tr>
+<tr>
+<td>Overall keyword score</td>
+<td>55% demand, 45% the inverse of competition</td>
+</tr>
+<tr>
+<td>SEO score</td>
+<td>Fixed rules, listed under New post</td>
+</tr>
+<tr>
+<td>Views gained per day</td>
+<td>Today&#39;s count for each post minus the previous count for the same post</td>
+</tr>
+<tr>
+<td>Engagement rate</td>
+<td>Likes plus comments, divided by views; the median across videos</td>
+</tr>
+<tr>
+<td>Suggested posting time score</td>
+<td>Views divided by the usual views of the same account, grouped by weekday and hour</td>
+</tr>
+<tr>
+<td>Title test result</td>
+<td>Views gained during a version&#39;s phase divided by the days it ran</td>
+</tr>
+<tr>
+<td>Watch time, impressions, click-through rate, retention</td>
+<td>Reported by YouTube Analytics for the connected channel; Crosscast does not estimate them</td>
+</tr>
+<tr>
+<td>Sharpest fall in retention</td>
+<td>The largest loss of viewers across any three hundredths of the video, ignoring the first few seconds</td>
+</tr>
+<tr>
+<td>Clicks on a link</td>
+<td>Visits through the short address, not counting link previews and crawlers (recognised by how they identify themselves)</td>
+</tr>
+<tr>
+<td>Earned per click</td>
+<td>Earnings in the period divided by clicks in the period, for affiliate links</td>
+</tr>
+<tr>
+<td>Owed by a programme</td>
+<td>Everything entered or imported as earned, less everything recorded as paid</td>
+</tr>
+<tr>
+<td>Follower change</td>
+<td>Today&#39;s count less the earliest count inside the period</td>
+</tr>
+<tr>
+<td>Report comparison</td>
+<td>The same figures for the period of equal length just before</td>
+</tr>
+</tbody></table>
+<p>YouTube API quota used by the growth tools: about 102 units for a keyword lookup that is not saved, 3 units to refresh a tracked channel, 1 unit for trends. The default allowance is 10,000 units a day.</p>
+<h2>Server settings</h2>
+<p>Values in the <code>.env</code> file on the server. After changing any of them, run <code>sudo ./deploy/deploy.sh</code>.</p>
+<table>
+<thead>
+<tr>
+<th>Setting</th>
+<th>What it controls</th>
+<th>Default</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>PUBLIC_URL</code></td>
+<td>The address people open. Sign-in redirect addresses are built from it</td>
+<td>none; required</td>
+</tr>
+<tr>
+<td><code>APP_SECRET</code></td>
+<td>Encrypts stored platform access. Never change it after accounts are connected</td>
+<td>none; required</td>
+</tr>
+<tr>
+<td><code>POSTGRES_PASSWORD</code></td>
+<td>The database password</td>
+<td>none; required</td>
+</tr>
+<tr>
+<td><code>APP_NAME</code></td>
+<td>The product name shown in the app</td>
+<td>Crosscast</td>
+</tr>
+<tr>
+<td><code>ALLOW_SIGNUP</code></td>
+<td>Whether new people can register</td>
+<td>false</td>
+</tr>
+<tr>
+<td><code>MAX_UPLOAD_MB</code></td>
+<td>The largest video accepted</td>
+<td>4096</td>
+</tr>
+<tr>
+<td><code>WORKER_CONCURRENCY</code></td>
+<td>How many posts publish at the same time</td>
+<td>3</td>
+</tr>
+<tr>
+<td><code>API_RATE_PER_MINUTE</code></td>
+<td>Requests each API key may make a minute</td>
+<td>120</td>
+</tr>
+<tr>
+<td><code>MEDIA_RETENTION_DAYS</code></td>
+<td>Delete video files this many days after posting. 0 keeps them</td>
+<td>0</td>
+</tr>
+<tr>
+<td><code>DEFAULT_REGION</code></td>
+<td>The country used when none is given</td>
+<td>US</td>
+</tr>
+<tr>
+<td><code>YOUTUBE_API_KEY</code></td>
+<td>Turns on the growth tools</td>
+<td>off</td>
+</tr>
+<tr>
+<td><code>ANTHROPIC_API_KEY</code></td>
+<td>Turns on AI writing, written ideas, the coach and AI-chosen clip moments</td>
+<td>off</td>
+</tr>
+<tr>
+<td><code>AI_MODEL</code></td>
+<td>The model used for AI features</td>
+<td>claude-sonnet-5-5</td>
+</tr>
+<tr>
+<td><code>ELEVENLABS_API_KEY</code></td>
+<td>Turns on automatic captions for clips</td>
+<td>off</td>
+</tr>
+<tr>
+<td><code>OPERATOR_NAME</code>, <code>OPERATOR_EMAIL</code></td>
+<td>Who runs this copy, shown on the privacy and terms pages</td>
+<td>none</td>
+</tr>
+<tr>
+<td><code>SMTP_URL</code></td>
+<td>Turns on email: password resets, invites, alerts. For example <code>smtps://user:password@smtp.example.com:465</code></td>
+<td>off</td>
+</tr>
+<tr>
+<td><code>MAIL_FROM</code></td>
+<td>The sender shown on those emails</td>
+<td>no-reply at the server&#39;s address</td>
+</tr>
+<tr>
+<td><code>STRIPE_SECRET_KEY</code>, <code>STRIPE_WEBHOOK_SECRET</code></td>
+<td>Turns on paid plans. Point a Stripe webhook at <code>PUBLIC_URL/stripe/webhook</code></td>
+<td>off</td>
+</tr>
+<tr>
+<td><code>STRIPE_PRICE_CREATOR</code>, <code>STRIPE_PRICE_PRO</code>, <code>STRIPE_PRICE_AGENCY</code></td>
+<td>The Stripe price for each plan. A plan with no price is not offered</td>
+<td>none</td>
+</tr>
+<tr>
+<td><code>TRIAL_DAYS</code></td>
+<td>Length of the free trial on a first paid plan. 0 for none</td>
+<td>14</td>
+</tr>
+<tr>
+<td><code>REFERRAL_PERCENT</code></td>
+<td>The share of each payment a referrer earns. 0 turns referrals off</td>
+<td>20</td>
+</tr>
+<tr>
+<td><code>REFERRAL_MONTHS</code></td>
+<td>For how many months after sign-up a referred workspace earns its referrer a share</td>
+<td>12</td>
+</tr>
+<tr>
+<td><code>S3_ENDPOINT</code>, <code>S3_BUCKET</code>, <code>S3_ACCESS_KEY_ID</code>, <code>S3_SECRET_ACCESS_KEY</code></td>
+<td>Keep files in a storage bucket (Cloudflare R2, AWS S3, Backblaze B2, MinIO) instead of the server&#39;s disk</td>
+<td>off</td>
+</tr>
+<tr>
+<td><code>S3_REGION</code></td>
+<td>The bucket&#39;s region. <code>auto</code> for R2</td>
+<td>auto</td>
+</tr>
+<tr>
+<td><code>S3_CACHE_HOURS</code></td>
+<td>How long a local working copy is kept once the file is in the bucket</td>
+<td>48</td>
+</tr>
+<tr>
+<td><code>GOOGLE_CLIENT_ID</code>, <code>GOOGLE_CLIENT_SECRET</code></td>
+<td>YouTube connection. Can be entered on the Platform setup page instead, as can every platform and key below</td>
+<td>off</td>
+</tr>
+<tr>
+<td><code>TIKTOK_CLIENT_KEY</code>, <code>TIKTOK_CLIENT_SECRET</code></td>
+<td>TikTok connection</td>
+<td>off</td>
+</tr>
+<tr>
+<td><code>META_APP_ID</code>, <code>META_APP_SECRET</code></td>
+<td>Facebook and Instagram connection</td>
+<td>off</td>
+</tr>
+<tr>
+<td><code>X_CLIENT_ID</code>, <code>X_CLIENT_SECRET</code></td>
+<td>X connection</td>
+<td>off</td>
+</tr>
+<tr>
+<td><code>LINKEDIN_CLIENT_ID</code>, <code>LINKEDIN_CLIENT_SECRET</code></td>
+<td>LinkedIn connection</td>
+<td>off</td>
+</tr>
+</tbody></table>
+<p>Server scripts, run from the installation folder:</p>
+<table>
+<thead>
+<tr>
+<th>Script</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody><tr>
+<td><code>sudo ./deploy/update.sh</code></td>
+<td>Backs up, fetches the newest version, rebuilds, and confirms which version is running</td>
+</tr>
+<tr>
+<td><code>sudo ./deploy/deploy.sh</code></td>
+<td>Rebuilds and restarts. Use after changing <code>.env</code></td>
+</tr>
+<tr>
+<td><code>sudo ./deploy/backup.sh</code></td>
+<td>Saves the database to the <code>backups</code> folder and keeps 14 days</td>
+</tr>
+<tr>
+<td><code>sudo ./deploy/restore.sh &lt;file&gt;</code></td>
+<td>Puts a backup back, after saving the current database</td>
+</tr>
+<tr>
+<td><code>sudo ./deploy/account.sh reset-link &lt;email&gt;</code></td>
+<td>Prints a one-hour password reset link, for when email is not set up</td>
+</tr>
+<tr>
+<td><code>sudo ./deploy/account.sh disable-2fa &lt;email&gt;</code></td>
+<td>Turns off two-step sign-in for someone who lost their phone and their recovery codes</td>
+</tr>
+<tr>
+<td><code>sudo ./deploy/behind-cuewise.sh</code></td>
+<td>Publishes Crosscast through the web server that serves Cuewise</td>
+</tr>
+</tbody></table>
+<h3>Files in a storage bucket</h3>
+<p>With the four <code>S3_</code> settings filled in, every uploaded file is copied to the bucket as soon as it arrives, and the bucket becomes the copy that counts. The server keeps a working copy for <code>S3_CACHE_HOURS</code> and fetches a file again when something needs it. Files uploaded before the bucket was switched on stay on the server&#39;s disk and keep working. One file can be up to 5 GB.</p>
+</main>
+<footer><p><b>Crosscast</b>. Contact: <a href="mailto:zellavey@wilanproperties.com">zellavey@wilanproperties.com</a></p>
+<p><a href="privacy.html">Privacy Policy</a><a href="terms.html">Terms of Service</a><a href="guide.html">Guide</a><a href="faq.html">Questions</a></p></footer>
+</body></html>
